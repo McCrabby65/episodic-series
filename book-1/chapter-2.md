@@ -168,4 +168,4 @@ Aethron nodded.
 
 Then he started to fade, and the white rushed away with him. Suddenly Will had weight again. Gravity pressed him down, and his lungs dragged in a startled breath. He found himself blinking up at a canopy of trees. Sunlight flickered through the branches, and he could see patches of blue sky. Damp earth pressed cool against his back. The air smelled of leaves and loam, and somewhere nearby a bird was singing. After the empty white, it was almost too much.
 
-*D**efinitely not the white room anymore.*
+*Definitely not the white room anymore.*
