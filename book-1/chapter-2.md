@@ -138,13 +138,13 @@ Aethron raised a hand, and the white in front of them rippled like water. A wind
 
 Will found himself looking down on a forest that rolled on for miles, in every shade of green he had ever seen and a few he hadn't. A river wound through it, flashing silver in the sun. Beyond the trees, farmland spread out in patchwork squares, and a walled town sat beside the river with smoke curling from its chimneys.
 
-<p align="center">
-  <img src="..\images\2-Gateway-to-the-Enchanted-Realm.png" >
-</p>
-
 The view drifted north. The land rose into foothills, then into mountains so tall their peaks were lost in cloud. Something moved between them.
 
 A dragon glided out of the clouds. Even from this distance it was enormous, its scales catching the light like hammered copper. It banked lazily over a ridge, wings spread wide, and disappeared behind the peaks.
+
+<p align="center">
+  <img src="..\images\2-Gateway-to-the-Enchanted-Realm.png" >
+</p>
 
 *Was that a dragon?*
 
