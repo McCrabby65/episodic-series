@@ -4,7 +4,7 @@ Dec 1, 2026 · @Paul
 
 ## Premise
 
-A man from Earth dies in an odd accident before his time and gets a second life in another world, in a stranger's body, with a god watching over him.
+A man from Earth dies in an odd accident before his time and gets a second life in another world, in a stranger's body, with a god watching over him. The world is called Myrrhen.
 
 - He wakes floating in a white void, where a god tells him he wasn't supposed to die yet.
 - The god offers him the body of a man who has just died in the god's world.
@@ -59,7 +59,16 @@ An Earth man with practical skills, living in a borrowed adult body, who would r
 - **Home base:** a forest far from anyone in the Kingdom of Marant, where he lives at first. Once he starts traveling, he often teleports back to this home base because it's peaceful.
 - **Name: William Rowe. Age**: 28. Grew up in North Carolina; worked as a software developer for up to six years.
 
-**How he died:** while taking a kayaking class on the Nantahala River, Will was walking through the parking lot at the NOC when an overloaded timber truck drove past. The logs came loose, and one rolled over him and killed him.
+**How he died:** while taking a kayaking class on the Nantahala River. After the river run, his instructor, Josh, showed Will around the general store. On the way back to the camping area, they were walking along the side of the highway toward the bridge across the river. Will saw an overloaded timber truck leaning far to one side, then heard the chain break. He shoved Josh away from the road; Josh tipped over the guardrail but caught hold before falling to the rocks below, and survived; the last thing Will saw was a log falling right at him.
+
+**Chapter 1 details:**
+
+- The class had other instructors besides Josh, who was patient and genuinely wanted to teach, the opposite of Will's old martial arts instructor.
+- Will took a swim (flipped and bailed out) at Patton's Run; the class took out just after Lesser Wesser.
+- Josh joked that Will would have to wait for the River's End Restaurant for anything hot to drink.
+- Will bought postcards of Lesser Wesser and other spots for his sister, brother and parents, planning to fill them out later; they were never sent.
+- His sister texts the family chat ("Did you drown?"); Will says she thinks she's his mother most days.
+- Will told Josh he had "retired from dating" after an "undefeated record of rejections."
 
 **Family on Earth:** a loving family: both parents, an older sister and a younger brother. They all got along well and kept in touch.
 
@@ -141,7 +150,7 @@ The world has five races: humans, dwarves, elves, beast people and half-elves. T
 | Dwarves | Crafters and engineers; natural allies or rivals for the God of Magic and Technology |
 | Elves | Long-lived; may remember history the gods would rather keep quiet |
 | Beast people | Strong ties to Mossa, Goddess of Land, Nature and Animals; may face prejudice in human lands |
-| Half-elves | Caught between two peoples; a good source of outsider characters and companions |
+| Half-elves | Caught between two peoples; a good source of outsider characters and companions. Longer-lived and physically stronger than humans |
 
 **Kingdoms and politics:**
 
@@ -197,6 +206,104 @@ All magic takes mana, and each caster chooses where it comes from.
 **William's magical growth:** his potential for magic is enormous, but he arrives at the lowest level. Sorriel explains the basics of how magic works but won't teach him anything; William has to figure it out on his own. His biggest magical limitation is his imagination, which works two ways: it expands how he can use the spells he has, and with enough understanding of how an effect would work, he can design entirely new spells, always within Sorriel's no-offensive-magic restriction.
 
 **Scene idea:** William's first teleport. He doesn't have enough mana to bring anything beyond his physical body, so he arrives without weapons, clothes or shoes.
+
+**Status screen and skills (settled in Book 1, ch. 3):**
+
+- The status screen shows Name, Race, Level, Health, Mana and Skills. Tapping a skill shows a one-line tooltip with its mana cost. The gods' blessings and Bram's gift do not appear.
+- Character level and skill levels are separate. Character level grows with overall experience and is what appraisal compares against. Skill levels run 1–10 and grow with practice.
+- William at the start: Level 1, Health 120/120, Mana 30/30. Skills: Martial Arts (Lv. 4), Item Box, Appraisal, Healing, Teleport and Create Base (all Lv. 1).
+- Baseline: an average Level 1 human has about 100 Health and 10–20 Mana.
+- Mana grows with practice and with pushing close to empty. William's potential shows in how fast it grows, not in the starting number. Mana recovers with rest.
+
+**Mana growth (daily):** max mana grows overnight based on how much William spent that day: at least half his max gives +1, all of it gives +2. On his first day he spent 13 of 30, so his max stayed at 30 the next morning (ch. 4).
+
+**Skill leveling:**
+
+- Skills level up after a growing number of uses, on a ×1.5 curve: 10, 15, 23, 34, 51, 76, 114, 171 and 256 uses to reach Lv. 2 through Lv. 10 (about 750 uses in all).
+- Only uses with a real effect count (appraising the same rock over and over, or healing a cut that's already healed, doesn't). Failed attempts still count.
+- Martial Arts progresses through practice, not casting.
+- Progress shows on the status screen as a bar under each skill, labeled with the current level on the left and the next level on the right, with no use counts. A bar appears only once a skill has some progress (so it wasn't on William's first status screen in ch. 3).
+- William works it out himself: in ch. 4 he sees partly filled bars, then counts uses until a skill levels at exactly ten and the next bar fills more slowly.
+- Ideas for what levels do: Healing handles light wounds at Lv. 1–3, medium at 4–6, severe at 7+; Appraisal shows more detail at each level; Item Box and Teleport could get cheaper or faster (not yet decided).
+
+**Mana costs:**
+
+| Action | Cost |
+| --- | --- |
+| Store or retrieve one item | 1 |
+| Appraisal | 1 |
+| Healing | 2 or more, depending on the injury |
+| Create Base | 5 |
+| Teleport alone | 15 base; passengers and cargo cost more |
+
+- A failed attempt still costs mana.
+- A handful of small things (berries) counts as one item.
+
+**Item box details:**
+
+- The opening is a black square that William can place anywhere within range. Range is about 10 feet at 30 mana and grows with mana.
+- Living things pass straight through the opening without being stored.
+- Retrieved objects come out wherever the opening is, which is how he drops rocks from height.
+- Trying to store something too large fails with a sharp headache.
+- Anything non-living that passes through the opening is stored. Only whole, separate objects can be stored: a branch still on a tree won't go in (this could come up in passing in ch. 4).
+
+**Myrrhen plants so far:**
+
+- duskberry (looks like a blueberry; poisonous, rarely fatal), 
+- dreamcap mushroom (hallucinogenic; possibly useful for medicines),
+- bitterroot berry (shriveled, green and ugly; edible and very sour),
+- silverleap (a salmon-like fish that leaps upstream to spawn; edible when cooked) and its roe (edible), tinder fungus (catches sparks readily),
+- quartz (strikes sparks against steel),
+- brightwort (medicinal; chewed into a poultice, it draws out infection; found in ch. 5).
+
+**Name bank (not yet used in the story):** plain two-word English names, like the plants above, so the name hints at what it is.
+
+*Fruits (edible)*
+
+- **Sunplum:** small, golden and sweet.
+- **Thornapple:** tart green fruit on a spiny shrub.
+- **Honeyhusk:** papery husk around sticky, sweet pulp.
+- **Mistberry:** pale blue; grows in damp hollows near rivers; mildly sweet.
+- **Redcap:** bright red berry (it sounds like a mushroom, which is the joke).
+- **Sourpod:** lemony seed pod; could stand in for seasoning.
+
+*Nuts and seeds*
+
+- **Stonenut:** very hard shell; has to be cracked with a rock.
+- **Ashnut:** grows on gray-barked trees; tastes roasted even raw.
+- **Butterseed:** rich and oily; a fat source.
+- **Kettle acorn:** bitter until boiled ("Edible after boiling"), a pot gag.
+- **Wingseed:** spins down from tall trees; tiny but plentiful.
+
+*Poisonous*
+
+- **Widow's lace:** delicate white flowers, deadly roots; looks like wild carrot.
+- **Gravecap:** pale mushroom that grows near dead things; fatal.
+- **Falsefig:** looks like a ripe fig; causes violent sickness.
+- **Weepvine:** sap that blisters skin.
+- **Nightglass berry:** shiny black and tempting; stops the heart.
+- **Ratbane:** bitter seed that small animals avoid.
+
+*Medicinal*
+
+- **Knitbone:** leaves wrapped around a break help the bone set and speed healing.
+- **Feverfern:** steeped as a tea, it breaks a fever.
+- **Clotmoss:** packed into a cut, it stops bleeding fast.
+- **Sleepwort:** dulls pain and brings sleep; too much and you don't wake up.
+- **Gutroot:** chewed to settle the stomach and stop vomiting.
+- **Bluemallow:** a cooling salve for burns and rashes (and a cure for weepvine).
+- **Clearvein:** draws out snake and spider venom; tastes awful.
+- **Wakeleaf:** chewed to stay alert; the closest thing to coffee in the forest.
+- **Manawort:** rare; a tea that restores a little mana. Valuable to any mage.
+
+**Healing limits:** Healing closes wounds and mends tissue, but it does not cure infection, poison or disease. Those need cleaning, medicine (herbs found with Appraisal) or, eventually, a separate spell William invents. William learns this the hard way in ch. 5, when the thin wolf's healed leg turns out to be infected.
+
+**Healing range (settled in Book 1, ch. 4):** Healing works at a distance, but distance costs more and works less well. Touch is the cheapest and most effective (base cost, 2 MP for a small cut). At a few feet it costs about double; near the ~10 ft limit, about triple. The range grows with mana or Healing level. This is why William sags with exhaustion after healing the thin wolf from across the fire in ch. 4. In ch. 5 he's low on mana with her near death, so he has to touch her to afford the heal, which is how he gets bitten. He can work the rule out himself: "Healing from across the fire cost me almost everything. Healing my own hand cost two. Distance is expensive."
+
+**The wolves (Book 1):**
+
+- **The thin wolf:** female, an outsider to the local pack, emaciated, with an injured hind leg. Her mate was killed and she was hurt, likely by monsters displaced by the new dungeon. She has three starving pups hidden in a den nearby (revealed in ch. 5). William feeds her and heals her leg at the end of ch. 4, sealing in an infection.
+- **The local pack:** attacked William's camp on his second night, drawn by fish guts. William broke one wolf's hind leg with a dropped stone; it limped off after the pack. A possible thread for healing and reconciliation later.
 
 Casting a spell is done through visualization. Magic is common among the people of the world, but most can only cast very simple spells, such as tying shoes, cleaning glass or polishing metal.
 
