@@ -9,7 +9,10 @@
 ## Starting state
 
 - **Time:** early autumn, the morning after he leaves "home."
-- **Mana:** 76 (about 17 days of emptying it nightly at the end of Ch. 5).
+- **Character level:** 3 (every 3 skill level-ups = +1 level; he has 7). Each level adds +10 Health.
+- **Health:** 140/140.
+- **Mana:** 76 (about 17 days of emptying it nightly at the end of Ch. 5). Mana grows only through daily use, not character level.
+- **Title:** Den Father (first title; small effect: wolves are less likely to attack him).
 - **Skills:** Martial Arts Lv. 4, Item Box Lv. 4, Appraisal Lv. 4, Healing Lv. 2, Teleport Lv. 1, Create Base Lv. 1.
 - **Bases:** "home" (the lean-to, with the *There's no place like 127.0.0.1* sign) and the rapid.
 - **Gear:** dagger, club, a shirt with both sleeves cut off, pants, boots. Item Box holds fish, nuts, berries, herbs (Brightwort, Knitbone, Clotmoss, Sleepwort, Wakeleaf), rocks and firewood.
@@ -46,6 +49,7 @@
    - He fights with martial arts (dodging the spines, using the boar's momentum) and rocks dropped from the Item Box opening, the trick he used on the wolves.
    - Echo of Ch. 5: the dead boar's window said *Cause of death: ???*. This one is running from the same thing.
    - The scary part comes after the fight: whatever the boar was fleeing is still out there.
+   - Level-up after the fight: Martial Arts Lv. 5, his first from fighting (one practice session = 1 use; a real fight counts extra). With Teleport Lv. 2 from the commute, that's 9 skill level-ups: character Level 4, Health 150.
    - Optional payoff: Thornback meat, or a few spines, stored in the Item Box. Something to sell in town.
 
 5. **Wear and tear.**

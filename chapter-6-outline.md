@@ -5,7 +5,7 @@ Target about 2,800 words across five scenes. Close third on Will, past tense. Wo
 ## Scene 1: On the road (~400 words)
 
 - **Time and place:** the first morning after leaving "home." Will walks downstream along the river with the club in one hand.
-- **What happens:** he opens his status for the first time in weeks and takes stock: Mana 76; Item Box and Appraisal Lv. 4; Healing Lv. 2; Teleport and Create Base still Lv. 1.
+- **What happens:** he opens his status for the first time in weeks and takes stock: Level 3 (up from 1), Health 140, Mana 76; Item Box and Appraisal Lv. 4; Healing Lv. 2; Teleport and Create Base still Lv. 1. A new Titles line: **Den Father**. He taps it: "Trusted by a wolf family. Wolves are less likely to attack you." His reaction: he is not their dad.
 - **Purpose:** pay off the weeks of grinding; remind readers of his toolkit before the road tests it.
 - **Beat to land:** his reaction to the numbers (*idea:* "Okay. Now we're getting somewhere.").
 - **Sensory:** early autumn: cool mornings, first leaves turning, the river lower now the spawn is over.
@@ -34,7 +34,7 @@ Target about 2,800 words across five scenes. Close third on Will, past tense. Wo
     1. He dodges the first charge; the spines tear what's left of his shirt.
     2. Martial arts: footwork and using its momentum, but punches do nothing against that hide.
     3. The Item Box opening above it and a rock dropped from height, the trick from the wolf fight. Maybe it takes two rocks.
-- **After:** he stands over it, breathing hard. The realization: the boar wasn't attacking him; it was running from whatever killed the first one.
+- **After:** he stands over it, breathing hard. A flicker at the edge of his vision: Martial Arts (Lv. 5), his first level-up from fighting rather than magic. (The opening status shows Martial Arts still Lv. 4, with the bar about two-thirds full.) The realization: the boar wasn't attacking him; it was running from whatever killed the first one.
 - **Optional:** he stores the meat or some spines to sell in town.
 - **Purpose:** first monster fight; shows his non-offensive magic used creatively; escalates the threat.
 
@@ -50,5 +50,5 @@ Target about 2,800 words across five scenes. Close third on Will, past tense. Wo
 ## Numbers to keep straight
 
 - Mana: 76 at the start, +2 a night (he empties it with the commute plus nightly practice), so the low to mid 80s by Brakenford.
-- Teleport: Lv. 1 → Lv. 2 during the chapter. Create Base: one new base a day (Lv. 2 needs 10).
+- Teleport: Lv. 1 → Lv. 2 during the chapter. Martial Arts: Lv. 4 → Lv. 5 after the boar fight (one practice session = 1 use; a real fight counts extra). With those two, 9 skill level-ups: character Level 4, Health 150, shown here or noticed in Ch. 7. Create Base: one new base a day (Lv. 2 needs 10).
 - Bases by the end: "home," the rapid, and one for each night on the road; the last one is within sight of Brakenford.

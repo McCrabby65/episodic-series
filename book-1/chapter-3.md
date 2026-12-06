@@ -64,9 +64,9 @@ Appraisal: Reveals information about objects and creatures below your level. (Co
 
 Healing: Mends injuries using the caster's own mana. Cannot restore the dead. (Cost: 2 MP or more, depending on the injury). "Note to self: don't die again."
 
-Teleport: Moves the caster between base circles. Passengers and cargo increase the mana cost. (Base cost: 15 MP). "Fifteen out of thirty. So one jump and I'm half empty."
+Teleport: Moves the caster between Base circles. Passengers and cargo increase the mana cost. (Starting cost: 15 MP). "Fifteen out of thirty. So one jump and I'm half empty."
 
-Create Base: Creates a designated base circle. Can only be used with the Teleport skill. (Cost: 5 MP). "I should try this between two points that are close together."
+Create Base: Creates a designated Base circle. Can only be used with the Teleport skill. (Cost: 5 MP). "I should try this between two points that are close together."
 
 Will thought about his skills. *I should probably practice my magic every day to get my mana up. I'll stay away from Teleport for now, since it costs so much.*
 
