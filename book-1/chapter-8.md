@@ -44,13 +44,13 @@ He thanked her and stepped out of the inn. He saw the sign for Calidia's General
 
 He looked around the square and saw the chapel doors were open. *I should ask Aethron about my skills.*
 
-Will turned and walked to the chapel. He stepped through the door and looked around. When he didn't see anyone, he walked to the front. There were five statues with candles burning in front of each.
+Will turned and walked to the chapel. He stepped through the door and looked around. When he didn't see anyone, he walked to the front. There were five statues with candles burning in front of each. The chapel smelled of beeswax and old wood, and morning light slanted in through a round window above them.
 
 Will recognized Aethron, but not the others. He knelt in front of Aethron's statue, closed his eyes and thought, *Aethron, please hear me.*
 
 "Yes, William. I am glad to see you have settled into life on Myrrhen."
 
-Will opened his eyes. He was back in the white space.
+Will opened his eyes. He was back in the white space. Same endless white, same perfect silence. At least this time he wasn't dead.
 
 "You are not here physically. I thought that introductions face to face would be easier."
 
@@ -66,7 +66,7 @@ Will opened his eyes. He was back in the white space.
 
 "Mossa," said a beautiful woman who looked only a few years older than Will. She wore a simple shirt and pants. Will looked down and noticed that she was not wearing any shoes and that her feet seemed to be stained green toward the soles. She was a little shorter than Will and had auburn hair that was braided. Will immediately thought of his older sister Rachel when he looked at Mossa.
 
-"Kestra," said a girl who appeared to be in her mid to late teens. She had short blond hair and wore a simple shirt, pants and boots. She also wore a worn traveler's long coat. She seemed to have a lot of bottled energy.
+"Kestra," said a girl who appeared to be in her mid to late teens. She had short blond hair and wore a simple shirt, pants and boots. She also wore a worn traveler's long coat. She bounced on her heels as if standing still was costing her money.
 
 "I'm William Rowe. Will, for short."
 
@@ -74,13 +74,15 @@ Will opened his eyes. He was back in the white space.
 
 "Will, have you been able to adjust to life in the forest?" asked Aethron.
 
-"Yeah, I befriended a mother wolf and her pups. We watch out for each other. I finally made it to Brakenford. Is it common for towns to charge fees to enter?"
+"Yeah, I befriended a mother wolf and her pups. We watch out for each other." Mossa's smile widened at that. "I finally made it to Brakenford. Is it common for towns to charge fees to enter?"
 
 "Every town and city charges an entrance fee," said Kestra. "Brakenford's fee is normal for a frontier town."
 
 "Over time, the cost is going to make it difficult to get supplies. And I worry that someone else will have Appraisal and see that I have Teleport and Item Box."
 
 "It is what it is," said Aethron.
+
+*A god who says "it is what it is." Great.*
 
 "Is there anything that can be done to hide my skills?"
 
@@ -112,7 +114,7 @@ Will opened his eyes. He was back in the white space.
 
 Sorriel smiled without answering. The white space and the gods slowly faded.
 
-Will was kneeling in the chapel. He stood up and stretched. The candles in front of Aethron's statue had not burned down.
+Will was kneeling in the chapel. He stood up and stretched. The candles in front of Aethron's statue had not burned down. He looked along the row of statues. Now he knew who they were. The sculptor had even given Sorriel his glasses.
 
 On his way out, he saw an offering box, so he dropped in the two coppers Marry had given him as change. He looked at Calidia's, but it was still shuttered. *Okay, I still need to pay the guards and check on the wolves.*
 
@@ -123,3 +125,91 @@ He walked back toward the gate he'd come through yesterday. As he got closer, he
 The guard looked him up and down. "I almost didn't recognize you with a shirt on."
 
 Will handed the guard a silver coin and got back seven copper coins. He thanked the guard, then headed out of the gate toward his Base outside town.
+
+He checked to be sure that no one was near, then took his clothes off and put them in his Item Box. *Teleport.*
+
+The familiar sight of his crooked sign, the smell of pine and woodsmoke, and the pups tumbling in the leaves brought a smile to his face. "Honey, I'm home." The mother wolf huffed, then resumed watching the pups play.
+
+Will dressed, then sat down by the fire pit. The mother wolf walked over, then butted him with her head, looked at the pups, then back at Will. "I'll take care of them." She huffed again, then ran into the forest.
+
+He opened his status. A lot of his skills had gone up since he'd last really looked, and he wanted to see what the new levels did.
+
+> **Name:** William Rowe
+>
+> **Race:** Half-elf
+>
+> **Level:** 4
+>
+> **Health:** 150/150
+>
+> **Mana:** 69/84
+>
+> **Title:** Den Father
+>
+> **Skills:**
+>
+> > Martial Arts (Lv. 5)
+> >
+> > Item Box
+> >
+> > Appraisal (Lv. 5)
+> >
+> > Healing (Lv. 2)
+> >
+> > Teleport (Lv. 2)
+> >
+> > Create Base (Lv. 1)
+
+He tapped each of his skills to see if the increased level meant that the skill worked differently.
+
+Martial Arts: Unarmed combat techniques. Improves with practice. *Thanks. Very helpful.*&#32;
+
+Appraisal: Now reveals an item's condition and origin. *Could be useful.*
+
+Teleport: Worn clothing travels with the caster.
+
+He looked down at himself, remembering every time he'd stripped down before teleporting since he reached level two. *Every single time. Never skip the release notes.*
+
+Will watched the pups playing. The pup with the lightest coat was playing tug-of-war with his bootlace. The pup with the darkest coat was pouncing on the other pups, on Will, and sometimes random objects. The pup with the white sock was watching everything calmly, like its mother did.&#32;
+
+He watched the charcoal pup pounce on the pup with the white sock again. "Okay, Charcoal, play nice." He stopped. "Charcoal" was a description, not a name. *That's fine. Descriptions are fine.*
+
+One of the biggest problems in software development was naming things. If you gave it a name, it was yours from then until the end of time.
+
+*I'm not naming them.*
+
+Will thought about the roar he'd heard yesterday outside of Brakenford. *Whatever made that noise is too big for me to handle.*
+
+Then he looked at the pups. What would the mother wolf do if something like that came near the den? *She'd take the pups and leave.*
+
+But the pups were still small and couldn't run as fast as their mother. *And they get distracted easily.*
+
+If she moved them while he was in town, he'd never know where they'd gone. Or if they'd made it.
+
+The mother wolf returned and brought back a rabbit. She dropped it by the firepit, then sat down in her normal spot, huffed and looked at Will. "Yes, dear."
+
+Will started a fire, then cleaned the rabbit. It took him ten minutes this time instead of an hour. Progress. He put it on the spit. After thirty minutes, the rabbit was ready. Will took a leg and gave the rest to the mother wolf, who let the pups fight over it.
+
+Will watched the pups fight over the food for a few minutes. Then he looked at the mother wolf. "I'll be back tomorrow." She flicked her ear and turned to watch the pups.
+
+He got up and walked over to the Base. He paused. *If this doesn't work, it's going to be really embarrassing.*
+
+*Teleport.*
+
+The world blinked. He was standing at the Base outside town, still fully dressed. He checked. Shirt, pants, boots. All present.
+
+*Teleporting with my clothes on is much more convenient.*
+
+Will walked back to the gate and joined the line of people wanting in. The afternoon line was shorter than yesterday's: a farmer with a cart of turnips and two women with baskets on their hips. After a few minutes, Will was called up. "Hey, didn't you just head out this morning?" asked the guard.
+
+"Yep, but I'm back now."
+
+"If you're going to be doing this more, you might want to join the Adventurer's Guild. Since they help out so much, they don't have to pay the entrance fee," said the guard.
+
+"I plan to, but I can't join them just yet."
+
+The guard shrugged. "Suit yourself. That'll be three copper."
+
+Will handed the guard three copper coins and entered Brakenford. He walked back to the town center, then looked at Calidia's General Goods, which was open now. Whenever second bell was, it had come and gone. He crossed to the doorway and stopped. A warm, earthy smell drifted out, with a hint of something like honey.
+
+*This smell. It's not coffee. Is it tea?*
