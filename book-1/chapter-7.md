@@ -1,10 +1,10 @@
 # Chapter 7
 
-As Will was getting closer to the gate, he ducked behind a tree. *I don't want to advertise that I can use Item Box.* Will took the Thornback Boar tusks and spines out of his Item Box and wrapped them in the remains of his shirt. Then he joined the line waiting to enter. Cart wheels creaked, a goat bleated somewhere ahead, and dust from the road hung in the air. People grumbled about the wait, the price of grain and each other.
+As Will was getting closer to the gate, he ducked behind a tree. While he was there, he cast Create Base in the leaves. A Base this close to town could come in handy. *I don't want to advertise that I can use Item Box.* Will took the Thornback Boar tusks and spines out of his Item Box and wrapped them in the remains of his shirt. Then he joined the line waiting to enter. Cart wheels creaked, a goat bleated somewhere ahead, and dust from the road hung in the air. People grumbled about the wait, the price of grain and each other.
 
 *Time to do some research.* Will cast Appraisal down the line. Everyone here was lower level than him. *Apparently that's what weeks of grinding gets you.*
 
-Further up the line was a dwarf, a tool vendor according to his window. He was taller than Will expected, around four and a half feet tall, and instead of being stocky, he was built like a bodybuilder. He did have a beard with small braided sections. *Sort of** like Tolkien's dwarves.*
+Further up the line was a dwarf, a tool vendor according to his window. He was taller than Will expected, around four and a half feet tall, and instead of being stocky, he was built like a bodybuilder. He did have a beard with small braided sections. *Sort of like Tolkien's dwarves.*
 
 There was a beast person behind the dwarf. She looked like any other human, except for the dog ears on top of her head and the tail. She had a small cart filled with vegetables. *Farmer*, said her window, which was the least surprising thing he'd learned all day.
 
@@ -12,7 +12,7 @@ Next was a human, a traveling trader by his window, with a wagon that looked lik
 
 Every Appraisal window in the line had an Occupation. Will opened his own status. His didn't. *At least it doesn't say Unemployed.*
 
-Everyone else in line was fully clothed. Some even wore jackets against the autumn chill.
+Everyone else in line was fully clothed. Some even wore jackets against the autumn chill. Will's own jacket was back at the lean-to, where the pups had chewed it into a bed.
 
 A horse snorted right behind him. He turned to see a team of horses and a fancy wagon. There was a well-dressed man sitting beside a rugged fellow who held the reins of the horses. The well-dressed man wore several gaudy rings and held a handkerchief to his nose.
 
@@ -24,17 +24,17 @@ Then he added, "He's indecent!" *If I had more clothes, I'd be wearing them.* "A
 
 Will looked back at the man and cast Appraisal.
 
-> **Name: **Mortimer Vane
+> **Name:** Mortimer Vane
 >
 > **Race:** Human
 >
 > **Occupation:** Merchant
 >
-> **Level: **2
+> **Level:** 2
 >
 > **Health:** 96/100
 >
-> **Mana: **11/11
+> **Mana:** 11/11
 >
 > **Skills:**
 >
@@ -66,9 +66,7 @@ Then he held out the tusks and spines wrapped in his old shirt. The guard looked
 
 "Not that I could tell. It looked panicked, like it was running from something."
 
-The guard frowned and glanced upriver. "Did you ever find out what it was running from?"
-
-"Nope. I didn't see anything else. But I heard a roar as I was coming over the hill. Maybe that was what spooked the Thornback."
+The guard frowned and glanced upriver. "Did you ever find out what it was running from?" "Nope. I didn't see anything else. But I heard a roar as I was coming over the hill. Maybe that was what spooked the Thornback."
 
 "Everybody heard that. Well, maybe not Bert. He's deaf as a post."
 
@@ -96,7 +94,7 @@ Will continued down the street. It eventually widened into an open square crowde
 
 Will waited for the group to pass him, then followed, staying at least ten feet back. *Mental note: don't surprise people with weapons.*
 
-As Will followed the adventurers, he passed a few people gathered around a low stone wall, hauling up a bucket on a rope. *It's more like walking water**.*
+As Will followed the adventurers, he passed a few people gathered around a low stone wall, hauling up a bucket on a rope. *It's more like walking water.*
 
 Beside it stood a notice board covered in papers. *I hope the literacy rate is high, otherwise this is a waste of time.*
 
@@ -160,7 +158,7 @@ Then he appraised one of the silver coins.
 >
 > Worth 10 copper.
 
-*Base 10! **Finally, something in this world **makes sense.*
+*Base 10! Finally, something in this world makes sense.*
 
 "Gilda, can I ask you a question?"
 
@@ -208,7 +206,7 @@ A second later, a smaller girl who was clearly her sister came running over. "An
 
 "Okay, mama!" said Wren and Hettie at the same time.
 
-Hettie took Will to his room. It was a simple ten-by-ten room with a bed by the window. Hettie ran over and opened the window, and a light breeze came in. Will sat on the bed, which was comfortable and clean. The straw mattress rustled under him, the wool blanket was rough against his palm, and the whole room smelled faintly of soap. "This is perfect."&#32;
+Hettie took Will to his room. It was a simple ten-by-ten room with a bed by the window. Hettie ran over and opened the window, and a light breeze came in. Will sat on the bed, which was comfortable and clean. The straw mattress rustled under him, the wool blanket was rough against his palm, and the whole room smelled faintly of soap. "This is perfect."
 
 Just then, Wren came running into the room. "Hey, Will. Mama said you need to be dressed to eat." She held out a simple shirt.
 
@@ -244,7 +242,7 @@ After a minute, Hettie came over carrying a bowl, spoon, and a chunk of bread. "
 
 "Thank you, Hettie."
 
-Will held up the bread and sniffed it. The aroma of sourdough was almost intoxicating. He took a bite. The crusty shell crunched perfectly while the soft inside carried the light sour flavor. *This is heaven.* Will remembered the last time he had tasted sourdough bread. It was at his parents' house, when he was over for breakfast. Rachel was going through a bread-baking phase and had just baked a loaf of sourdough for them to try.
+Will held up the bread and sniffed it. The aroma of sourdough was almost intoxicating. He took a bite. The crusty shell crunched perfectly while the soft inside carried the light sour flavor. *This is heaven.* Will remembered the last time he had tasted sourdough bread. It was at his parents' house, when he was over for breakfast. His sister, Rachel, was going through a bread-baking phase and had just baked a loaf of sourdough for them to try.
 
 Will set the bread down on the table. He felt something on his face and reached up. Tears.
 

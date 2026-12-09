@@ -8,9 +8,9 @@ While the pack circled the tree, another wolf came limping into the area. It loo
 
 Will stayed wedged in the fork for the rest of the night. He tried to sleep, but he kept jerking awake every time he dreamed he was falling. As morning approached, Will finally drifted off, only to be woken by squirrels running across him. Startled, Will jerked away and started to slide off the branch. He grabbed the trunk, scraping his arms raw, and hung on. *Reincarnated in a new world, only to be killed on day one by a squirrel. Typical.*
 
-Climbing down, Will took a moment to rest at the base of the tree and check the scrapes on his arms. They weren't serious, so he checked his status instead. His mana was full, but his maximum was still thirty. *Guess I didn't work hard enough yesterday.* A thin green bar now ran beside most of his skills, starting at the skill's level and ending at the next one: (Lv. 1) on the left, (Lv. 2) on the right. *It's showing my progress to the next level. But what causes it to go up and by how much?*
+Climbing down, Will took a moment to rest at the base of the tree and check the scrapes on his arms. They weren't serious, so he checked his status instead. His mana was full, but his maximum was still thirty. *Guess I didn't work hard enough yesterday.* A thin green bar now ran beside some of his skills, starting at the skill's level and ending at the next one: (Lv. 1) on the left, (Lv. 2) on the right. *It's showing my progress to the next level. But what causes it to go up and by how much?*
 
-The bar beside Item Box was about three quarters full, the bar for Appraisal was not even half full, and the bar beside Healing barely had any green. The bar beside Martial Arts was under half, and Teleport and Create Base had no bar at all.&#32;
+The bar beside Appraisal was nearly half full, and the bar beside Healing barely had any green. The bar beside Martial Arts was under half, and Item Box, Teleport and Create Base had no bar at all.
 
 Will's stomach growled, reminding him that he had more important concerns. "Right, breakfast first." *I really want something with meat.*
 
@@ -24,7 +24,7 @@ Will found a branch that was relatively straight and used his dagger to cut it f
 
 Will crawled out onto a rock shelf that reached out over the eddy where he had seen the fish. On his stomach he peered over the edge into the water. There was the fish, still swimming there. He took aim and jabbed the spear into the water, but the fish darted away. He waited a minute until another fish swam near and tried again. This time the spear hit the rocks at the bottom and snapped. The fish didn't even bother to hurry. "That went well."
 
-Will sat up and looked toward the rapid. Some of the fish were leaping out of the water, trying to clear the drop. "Like salmon." *Maybe I can* *just catch one.*
+Will sat up and looked toward the rapid. Some of the fish were leaping out of the water, trying to clear the drop. "Like salmon." *Maybe I can just catch one.*
 
 He walked to the top of the rapid and saw that the water was relatively shallow above the drop. "As long as I stay away from the deeper area, I shouldn't be in any danger." *I hope.*
 
@@ -80,7 +80,7 @@ Will looked around for things he could use. He remembered from the show that he 
 
 He gathered a few softball-sized stones, cleared a patch of ground several feet from the tree he'd slept in and dug a shallow pit. With the stones ringed around it, he built a small teepee of branches the way he remembered from the show, the nest and fungus ready beside it.
 
-"Test 1. Fire." Will took the quartz and struck it against the dagger. Nothing. No sparks. *Hmm. Maybe I need to hit it harder. *He tried harder and still nothing. He tried several more times with no results. *What am I doing wrong?*
+"Test 1. Fire." Will took the quartz and struck it against the dagger. Nothing. No sparks. *Hmm. Maybe I need to hit it harder.* He tried harder and still nothing. He tried several more times with no results. *What am I doing wrong?*
 
 He tried to remember more from the show then said, "Oh. The rock needs to have a sharp edge, and mine's been tumbled smooth by the river." He set the pebble on a flat stone and cracked it with another rock. The broken face was jagged and sharp. "Okay, let's try this again." Holding the dagger, he struck it with the sharp edge of the quartz and was rewarded with a few small sparks that fell on the ground right beside the fungus. "At least it's progress."
 
@@ -116,7 +116,7 @@ Will walked back to the stream and found a large, flat rock beside it. He washed
 
 *That's debatable.*
 
-Will moved the roe to his Item Box. As the roe vanished, something flickered at the edge of his vision. He opened his status. Item Box now read (Lv. 2), and a new, empty bar stretched toward (Lv. 3). "Huh. I've been using it all day. So it levels with use."
+Will moved the roe to his Item Box. As the roe vanished, something flickered at the edge of his vision. He opened his status. Appraisal now read (Lv. 2), and a new, empty bar stretched toward (Lv. 3). "Huh. I've been appraising everything in sight. So it levels with use."
 
 Will rinsed the fish clean in the stream and carried it back to the fire. He skewered the fish on the green stick and held it over the flames. The skin blackened after a few minutes. Will pulled it back and felt the inside. It was still cold. *Guess it's like a slow roast.*
 
@@ -134,15 +134,15 @@ The wolves split into two groups to come at him from both sides. Will held the c
 
 A larger wolf came forward, growling. It charged at Will but stopped short, teeth bared, snarling and barking.
 
-Will stood his ground and yelled, "Who's next? Who's next?" swinging his bat through the air between them.
+Will stood his ground and yelled, "Who's next? Who's next?" swinging his club through the air between them.
 
 The leader kept growling at Will, then made a huffing noise and turned away. The other wolves followed at a run, except for the one Will had injured. It limped after the rest of the pack as fast as it could.
 
-Will let out a breath he hadn't realized he was holding, then sat down. *I hated having to hurt that wolf, but I didn't have much choice. *Will stared into the fire, wondering what would happen to the wolf he had hurt. Then leaves rustled on the far side of the fire. He looked up and saw the wolf that had followed the pack last night. From this angle it was clear that it had not eaten in several days. Will could see its ribs through its fur. On an impulse, Will pulled the rest of the fish from his Item Box. He took a few slow steps around the side of the fire, watching the wolf to make sure he didn't scare it, or provoke it.&#32;
+Will let out a breath he hadn't realized he was holding, then sat down. *I hated having to hurt that wolf, but I didn't have much choice.* Will stared into the fire, wondering what would happen to the wolf he had hurt. Then leaves rustled on the far side of the fire. He looked up and saw the wolf that had followed the pack last night. From this angle it was clear that it had not eaten in several days. Will could see its ribs through its fur. On an impulse, Will pulled the rest of the fish from his Item Box. He took a few slow steps around the side of the fire, watching the wolf to make sure he didn't scare it, or provoke it.
 
 The thin wolf watched him nervously.
 
-Once he was a few feet away from the fire, he set the cooked fish down, then backed up to his seat.&#32;
+Once he was a few feet away from the fire, he set the cooked fish down, then backed up to his seat.
 
 The wolf watched Will for a few seconds before slowly moving toward the fish. Then it reached the fish and tore into it.
 

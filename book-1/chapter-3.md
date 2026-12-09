@@ -24,7 +24,7 @@ Will ran through a set of punches and strikes, then kicks at low, middle and hig
 
 Aethron had mentioned that there was status magic in this world. "Let's see how that works."
 
-"Status," said Will. Nothing happened. Then he remembered that magic in this world worked by visualizing. He pictured a screen like a tablet and one appeared floating in front of him.
+"Status," said Will. Nothing happened. Then something surfaced from the body's memory, like a word on the tip of his tongue: he knew that magic in this world worked by visualizing. He pictured a screen like a tablet and one appeared floating in front of him.
 
 > **Name:** William Rowe
 >
@@ -40,7 +40,7 @@ Aethron had mentioned that there was status magic in this world. "Let's see how 
 >
 > > Martial Arts (Lv. 4)
 > >
-> > Item Box (Lv. 1)
+> > Item Box
 > >
 > > Appraisal (Lv. 1)
 > >
@@ -165,10 +165,6 @@ While Will was eating the berry, a squirrel came over and watched him eat. Out o
 Will gathered a few of the Bitterroot berries and put them into his Item Box. While picking one, he cut his palm on a thorn. He looked at the cut as a small drop of blood gathered.
 
 Will concentrated on the cut and envisioned it closing up. A green light formed around his hand, and then the cut slowly closed. Warmth spread through his palm like sun on bare skin, followed by a faint itch as the skin knit itself back together. After he was finished, Will felt a little tired, like he'd just climbed a long flight of stairs. He checked his status and saw that his mana was down to 17. *Guess teleport will have to wait for another day.*
-
-<p align="center">
-  <img src="..\images\3-William’s-Magic-Awakens.png" >
-</p>
 
 The light filtering through the trees had turned orange, and the shadows had grown long. The air was cooling, and one by one, the birds were going quiet. Will sat down on a tree root and took stock. "I've got seventeen mana, no shelter, no fire, a dagger and an Item Box with some hallucinogenic mushrooms and a handful of sour berries." *Not the ideal situation.*
 

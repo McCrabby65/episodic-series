@@ -6,11 +6,11 @@ Will followed the stream to the river, then continued following the river downst
 >
 > **Race:** Half-elf
 >
-> **Level: **3
+> **Level:** 3
 >
 > **Health:** 140/140
 >
-> **Mana: **76/76
+> **Mana:** 76/76
 >
 > **Skills:**
 >
@@ -26,9 +26,7 @@ Will followed the stream to the river, then continued following the river downst
 > >
 > > > Create Base (Lv. 1)
 >
-> **Titles:**
->
-> > Den Father
+> **Titles:** Den Father
 
 "Den Father." *That's new.*
 
@@ -38,11 +36,11 @@ Den Father: Trusted by a wolf family. Wolves are less likely to attack you.
 
 *Who assigns these titles? Couldn't they come up with something that sounded cooler?*
 
-His level had gone up, along with Item Box, Appraisal and Healing. His health and mana were both higher too, and even the bar beside Martial Arts was most of the way to level five. *Okay. Now we're getting somewhere.*
+His level had gone up, along with Appraisal and Healing. His health and mana were both higher too, and even the bar beside Martial Arts was most of the way to level five. *Okay. Now we're getting somewhere.*
 
 Will closed his status and enjoyed the walk.
 
-The air was crisp, not cold. Will was thankful for his morning workouts. His bare arms were less thankful. Walking through the trees reminded Will of hiking through the Smokies in October. The leaves were a mix of yellow, orange, and red. *This is beautiful. Mom would have loved this**.*
+The air was crisp, not cold. Will was thankful for his morning workouts. His bare arms were less thankful. Walking through the trees reminded Will of hiking through the Smokies in October. The leaves were a mix of yellow, orange, and red. *This is beautiful. Mom would have loved this.*
 
 As dusk approached, Will found a level area and cast Create Base, then took all of his clothes off and put them in Item Box. Then Will cast Teleport. His stomach lurched and his ears popped. His surroundings blurred, then settled into the camp near his lean-to. The evening air was cold on his bare skin. The mother wolf watched Will.
 
@@ -50,7 +48,7 @@ As dusk approached, Will found a level area and cast Create Base, then took all 
 
 Will got dressed and went to the firepit. He noticed that there was a freshly killed rabbit next to the stones of the fire. He turned to the mother. "Thank you."
 
-Will got the fire started, then took the rabbit to the stream to clean it, making sure to save the guts for the wolves. He put the rabbit on a spit over the fire and watched it cook. Fat dripped into the flames and hissed, and the smell of roasting meat made his stomach growl. After weeks of fish, it smelled like heaven. One of the pups came over and attacked his hand. Then another came and attacked his leg. Will kept turning the rabbit every minute or two. After about half an hour, it was ready. Will took a leg for himself and gave the rest to the wolves.
+Will got the fire started, then took the rabbit to the stream to clean it, making sure to save the guts for the wolves. He put the rabbit on a spit over the fire and watched it cook. Fat dripped into the flames and hissed, and the smell of roasting meat made his stomach growl. After weeks of mostly fish, it smelled like heaven. One of the pups came over and attacked his hand. Then another came and attacked his leg. Will kept turning the rabbit every minute or two. After about half an hour, it was ready. Will took a leg for himself and gave the rest to the wolves.
 
 After another hour, Will started his nightly mana training. First, he cast Healing on his bites from the pups.
 
@@ -112,7 +110,7 @@ Suddenly there was the sound of something big charging through the brush. A Thor
 
 Will quickly dodged to the side. The spines on the Thornback tore strips out of the front of his shirt. Will felt a stinging across his chest, but had no time to worry about it.
 
-He swung his club at the gaps between the spines, but its hide was too thick. *Club and knife are no use here.*
+He swung his club at the gaps between the spines, but its hide was too thick. *Club and dagger are no use here.*
 
 Will kept dodging the boar trying to think of something he could do against this monster. Then he remembered when the wolf pack attacked.
 
@@ -142,7 +140,7 @@ After resting, Will continued downstream with his club in hand and more alert fo
 
 At dusk, Will found a spot and cast Create Base, stored his clothes, then teleported home.
 
-When Will returned, he counted the pups. *Three. *The mother wolf watched him do it. "Just checking," he said. Then he got dressed and took the boar out of Item Box. It crashed to the ground. Will glanced at the mother wolf, who for once looked surprised. That quickly faded. She got up and walked over to Will, sniffed the fresh bloodstains on his shirt, then huffed and went to tear a chunk out of the boar along with her pups. Soon the camp was full of tearing and crunching, and the pups growled at each other over the best scraps. Will smiled. It sounded like dinner at home.
+When Will returned, he counted the pups. *Three.* The mother wolf watched him do it. "Just checking," he said. Then he got dressed and took the boar out of Item Box. It crashed to the ground. Will glanced at the mother wolf, who for once looked surprised. That quickly faded. She got up and walked over to Will, sniffed the fresh bloodstains on his shirt, then huffed and went to tear a chunk out of the boar along with her pups. Soon the camp was full of tearing and crunching, and the pups growled at each other over the best scraps. Will smiled. It sounded like dinner at home.
 
 When the wolves had eaten their fill, Will pried off the tusks and collected the loose spines. *Monster parts. Those might be worth something in town. If I ever get there.*
 
@@ -160,9 +158,7 @@ Will pumped his arms in the air, and his shirt fell off. Will looked around and 
 
 "I hope I find a town soon, or I'll be walking around naked."
 
-Will continued walking downstream. Just after lunch, Will spotted a cart track. *Civilization!*
-
-After another thirty minutes of walking he saw several tree stumps. In the sky, Will saw thin lines of gray in the distance. *Where there's smoke there's fire. And people.*
+Will continued walking downstream. Just after lunch, Will spotted a cart track. *Civilization!* After another thirty minutes of walking he saw several tree stumps. In the sky, Will saw thin lines of gray in the distance. *Where there's smoke there's fire. And people.*
 
 Will walked up a small rise and when he got to the top he could finally see a town built beside the river. Dozens of buildings stood inside a wooden wall. Even from the rise, he could hear voices, the ring of a hammer and a dog barking, and smell cooking smoke. After weeks of wolves and birds, the noise of people stopped him in his tracks. The cart path led to the town entrance where people were lined up to enter. Each person stopped at the guards who seemed to ask them questions before letting them in.
 

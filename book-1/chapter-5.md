@@ -8,9 +8,7 @@ He checked his status and saw that his mana had recovered and increased to thirt
 
 *I guess running on empty pays off.*
 
-His Appraisal skill had increased to level two.
-
-*When did that happen?*
+The new bar beside Appraisal already showed a sliver of green.
 
 Will also noticed that Healing had a bit more green in the bar.
 
@@ -20,7 +18,7 @@ Will pulled out two of the Bitterroot berries and ate them. *I need to find some
 
 As he walked he kept casting Appraisal on anything that looked like a fruit or nut. Whenever Will found a fruit or nut that was edible, he would collect several and put them into his Item Box. He even found a few herbs, which he collected and stored.
 
-As Will was searching for food, he saw a dark pile near a tree. He walked closer and realized that it was the injured wolf he fed last night. *Appraisal.*&#32;
+As Will was searching for food, he saw a dark pile near a tree. He walked closer and realized that it was the injured wolf he fed last night. *Appraisal.*
 
 > Gray Wolf
 >
@@ -44,9 +42,9 @@ As Will was searching for food, he saw a dark pile near a tree. He walked closer
 >
 > Chewed into a poultice, it draws out infection.
 
-*Perfect! *Will gathered several leaves and put them into his Item Box. Then he went back to where the wolf was lying. The wound on its leg had swollen and was hot to the touch. "I'm sorry, but I need to get the infection out before I can help you." Will took out his knife and cut a small slit in the swollen wound. Foul smelling pus squirted out. The wolf let out a sigh and closed its eyes. Will quickly pressed his ear to its chest. He could still hear the heartbeat. Will squeezed all the pus out of the wound, then made the cut a bit bigger.
+*Perfect!* Will gathered several leaves and put them into his Item Box. Then he went back to where the wolf was lying. The wound on its leg had swollen and was hot to the touch. "I'm sorry, but I need to get the infection out before I can help you." Will took out his dagger and cut a small slit in the swollen wound. Foul smelling pus squirted out. The wolf let out a sigh and closed its eyes. Will quickly pressed his ear to its chest. He could still hear the heartbeat. Will squeezed all the pus out of the wound, then made the cut a bit bigger.
 
-Next Will used his knife to cut one of his sleeves off. He took the Brightwort out of his Item Box and started chewing it. The taste was bitter and his tongue started to go numb, but he kept chewing. Once it was a pulp, he spit it onto the sleeve. After finishing, he took some of the chewed leaves and pushed them into the cut he had made. Then put the remainder on the outside of the wound, tying his sleeve around its leg. He picked the wolf up to carry back to his camp, but noticed that there was a trail of blood leading away.
+Next Will used his dagger to cut one of his sleeves off. He took the Brightwort out of his Item Box and started chewing it. The taste was bitter and his tongue started to go numb, but he kept chewing. Once it was a pulp, he spit it onto the sleeve. After finishing, he took some of the chewed leaves and pushed them into the cut he had made. Then put the remainder on the outside of the wound, tying his sleeve around its leg. He picked the wolf up to carry back to his camp, but noticed that there was a trail of blood leading away.
 
 Curious, he followed the trail to some bushes. As he got nearer, he heard little noises. He pushed through the bush. Three pups lay curled together in a hollow under the roots, so thin he could see their ribs. One lifted its head and let out a squeak.
 
@@ -56,7 +54,7 @@ Will looked back down the blood trail toward the mother. It didn't lead away fro
 
 Carefully, Will picked up each of the pups and set them on the wolf. He carried all of them back to his camp. He set the mother wolf to the side of his spot at the fire. Then placed the pups beside her. He got another fire started. Then sat down to watch over the wolves. Will knew that he needed something to feed the pups, but all he had were fruits, nuts, herbs, and roe. *Wait. That's it.*
 
-Will got up and searched around for something to use like a plate. He found a loose section of bark on a fallen tree. Pulling it free, he took it back over to his fire and took the roe out. He put it on the smooth side of the bark and used the knife to mash it into a paste.
+Will got up and searched around for something to use like a plate. He found a loose section of bark on a fallen tree. Pulling it free, he took it back over to his fire and took the roe out. He put it on the smooth side of the bark and used the dagger to mash it into a paste.
 
 Then he put some of the paste on his finger and moved his finger in front of the smallest of the pups, the one with the lightest coat. It sniffed it, then licked his finger. They didn't have much strength, so when it opened its mouth, Will pushed his finger with the roe paste in. The pup spent several seconds licking his finger, then fell asleep. Will repeated the same process with the other two: the biggest, whose coat was so dark it was almost charcoal, and the middle pup, with one white sock. If the pup finished and wanted more, then Will would give them more. Eventually each pup fell asleep lying beside their mother.
 
@@ -74,7 +72,7 @@ The next thing he knew, birds were chirping and the sky was gray with morning. H
 
 The wolf didn't answer, but she didn't look away either.
 
-Will sighed. "Time to check the patient." He reached for the bandage around the wolf's leg. She growled as he untied the bandage. As Will pulled the bandage away, she lunged and bit Will's forearm. Will grimaced, but didn't pull away.&#32;
+Will sighed. "Time to check the patient." He reached for the bandage around the wolf's leg. She growled as he untied the bandage. As Will pulled the bandage away, she lunged and bit Will's forearm. Will grimaced, but didn't pull away.
 
 *Well, if you're strong enough to bite me, you're strong enough to be healed.*
 
@@ -90,13 +88,13 @@ Will checked the mother with Appraisal.
 >
 > Infected wound (clearing).
 
-*Not yet. *Will took more Brightwort out of his Item Box and chewed it, then put it on the wolf's wound and retied the bandage. He took more of the Brightwort out and then cut his other sleeve off, spat the chewed up leaves onto the sleeve, and wrapped it around the bite on his forearm. *Patient zero, meet patient one.*
+*Not yet.* Will took more Brightwort out of his Item Box and chewed it, then put it on the wolf's wound and retied the bandage. He took more of the Brightwort out and then cut his other sleeve off, spat the chewed up leaves onto the sleeve, and wrapped it around the bite on his forearm. *Patient zero, meet patient one.*
 
 Will decided to try to catch another fish while the mother and pups rested. He walked back to the rapid where he caught the first fish. He took off what was left of his shirt and his pants, then picked up his club. This time he stood sideways to the rapid. He'd learned that lesson the hard way. He batted a fish onto the bank on his second swing, then pinned it to the ground and used a rock to kill it. Now that he smelled like fish, he took a moment to wash in the river, then got dressed again.
 
 He took a four-foot green branch and put it through the gills of the fish and used that to carry it back to his camp. The wolves were still there. The mother was still watching him quietly. Will took the fish to the stream and cleaned it. This time he tried a shallower cut on the belly. As he cut, he held his breath. After a few seconds, he took a tentative breath. There was no stench like last time. *No "Hurk." Progress.* He finished cleaning the fish and started to toss the guts into the bushes, then stopped. *Last time that brought the whole pack.* He stored the guts, the roe and fish in his Item Box.
 
-When he got back to his camp, he set the fish guts in front of the mother wolf. "Waste not." She sniffed them, then ate every bite. Then he looked around until he found two branches around two feet each with a fork at the end. He used his knife to clean the branches and sharpen the end without the fork. Then he used one of the stones around his camp to hammer them into the earth on either side of the ring of stones around the fire. After that he took his green branch that he used to cook the first fish and speared the new fish then set the branch across the two forks.
+When he got back to his camp, he set the fish guts in front of the mother wolf. "Waste not." She sniffed them, then ate every bite. Then he looked around until he found two branches around two feet each with a fork at the end. He used his dagger to clean the branches and sharpen the end without the fork. Then he used one of the stones around his camp to hammer them into the earth on either side of the ring of stones around the fire. After that he took his green branch that he used to cook the first fish and speared the new fish then set the branch across the two forks.
 
 Occasionally Will would have to turn the fish, and after half an hour the fish was ready. Will cut a chunk off for himself, then gave the rest to the mother. She tore into the fish and was done before Will had sat back down to eat his piece.
 
@@ -126,7 +124,7 @@ Will cast Appraisal on himself.
 >
 > Not infected.
 
-*Even my own Appraisal **is judging me.*
+*Even my own Appraisal is judging me.*
 
 Will cast Healing on himself. The wave of dizziness was much worse this time.
 
@@ -154,7 +152,7 @@ Over the next few days, his life settled into a routine. In the mornings he ran 
 
 Near lunch, he would go to the river and try to catch fish for the mother wolf and pups. In the afternoons, he would work on his lean-to. Just before bed, Will would use up all of his mana, so that the next day it would go up.
 
-*The good thing about having wolf pups around is that **they usually need some form of Healing from their fights. Or I need Healing from being attacked by them.*
+*The good thing about having wolf pups around is that they usually need some form of Healing from their fights. Or I need Healing from being attacked by them.*
 
 When the lean-to was finished, Will stood in front of it and cast Create Base. A ring of glowing lines etched itself into the dirt before the entrance, then faded to a faint silver.
 
@@ -208,7 +206,7 @@ When the sun went down, the pack wolf started to stir. An hour later it sat up g
 
 The next night, Will heard the pack wolves howl. The first one was close, close enough that Will thought he knew which wolf it was. The next one was farther away. The last one was much farther away. *Maybe this is their way of calling a truce.*
 
-Over the next few weeks, autumn crept in. The spawning season for the fish ended. The nights were getting colder and the days were getting shorter. The mother wolf stayed close to the pups, but they were getting bigger every day. Soon the family would move on, and so would he.
+Over the next few weeks, autumn crept in. The spawning season for the fish ended. The nights were getting colder and the days were getting shorter. The mother wolf stayed close to the pups, and the pups were getting bigger every day. Will was the one getting restless.
 
 Will desperately wanted coffee, but there was no coffee in this world, or at least none he'd found. The closest thing was an herb called Wakeleaf. It worked like coffee. The only problem was the taste. It tasted like grass that something had crapped on and left to sit.
 

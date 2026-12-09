@@ -1,6 +1,6 @@
 # Chapter 2
 
-*Just white.* *Endless white. No* *horizon. No up or down.** Silence so complete that I can't hear a heartbeat**.** **No sensations at all. This is really weird.*
+*Just white. Endless white. No horizon. No up or down. Silence so complete that I can't hear a heartbeat. No sensations at all. This is really weird.*
 
 *Okay. Don't panic. Let's debug this.*
 
@@ -32,7 +32,7 @@ The man put a hand on his chest. "My name is Aethron. I am the God of Creation a
 
 "You are still you," said Aethron, then he frowned. "That was confusing. I just mean that your soul hasn't changed."
 
-Aethron smiled, and the white around them seemed to brighten a little.&#32;
+Aethron smiled, and the white around them seemed to brighten a little.
 
 *Okay, what's going on then? Did I die?*
 
@@ -62,7 +62,7 @@ The white waited.
 
 "Yes, Myrrhen is a world with magic. There are four main races: humans, dwarves, elves and beast people."
 
-*A used body.** Does it come with a waranty**?*
+*A used body. Does it come with a waranty?*
 
 "No warranty, I'm afraid. But he had a build that was closest to yours. Half-elves also have a longer lifespan than humans. And he had great potential for magic."
 
@@ -74,7 +74,7 @@ The white waited.
 
 "These gifts come with a condition, though. You will not be able to use offensive magic. A colleague of mine worried that you'd be overpowered if you had that ability."
 
-*That** would definitely be OP.*
+*That would definitely be OP.*
 
 "Yes."
 
@@ -92,7 +92,7 @@ Aethron tilted his head. "A what?"
 
 *I was a software developer. It came with the job.*
 
-"Myrrhen does have status magic," Aethron said slowly. "Anyone can cast it. It will tell you your name, your race, your level and your skills."
+"Myrrhen does have status magic," Aethron said slowly. "Anyone can cast it. It will tell you your name, your race, your level, your health and mana, and your skills."
 
 *Seriously? That's amazing.* Will would have pumped his fist if he'd had one.
 
@@ -108,7 +108,7 @@ Aethron only smiled.
 
 *Do I need to check in occasionally?*
 
-"Please do. We can't act directly in the mortal world, so if you want to talk to us, you'll need to go to a church or chapel and pray."
+"Please do. I can't act directly in the mortal world, so if you want to talk to us, you'll need to go to a church or chapel and pray."
 
 *Just pray? Like "Dear Aethron, please hear me"?*
 
@@ -116,11 +116,11 @@ Aethron only smiled.
 
 The question sat there a moment before he could make himself ask it.
 
-*Will my family be okay?* *Can you tell them I'm okay? Can you send them a message, or let them know where I am?*
+*Will my family be okay? Can you tell them I'm okay? Can you send them a message, or let them know where I am?*
 
 "I'm sorry, William. Earth isn't my world. I can see a little of it, but I can't reach into it, not even to whisper to them."
 
-*I don't even have eyes to *cry.* *An ache built where his chest used to be, with nowhere to go.
+*I don't even have eyes to cry.* An ache built where his chest used to be, with nowhere to go.
 
 "But I can tell you this: Josh will tell them what you did. They'll grieve, but they'll know you died saving someone."
 
@@ -141,10 +141,6 @@ Will found himself looking down on a forest that rolled on for miles, in every s
 The view drifted north. The land rose into foothills, then into mountains so tall their peaks were lost in cloud. Something moved between them.
 
 A dragon glided out of the clouds. Even from this distance it was enormous, its scales catching the light like hammered copper. It banked lazily over a ridge, wings spread wide, and disappeared behind the peaks.
-
-<p align="center">
-  <img src="..\images\2-Gateway-to-the-Enchanted-Realm.png" >
-</p>
 
 *Was that a dragon?*
 
