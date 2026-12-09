@@ -16,7 +16,7 @@ Will followed the stream to the river, then continued following the river downst
 >
 > > Martial Arts (Lv. 4)
 > >
-> > Item Box (Lv. 4)
+> > Item Box
 > >
 > > Appraisal (Lv. 4)
 > >

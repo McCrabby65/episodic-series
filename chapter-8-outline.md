@@ -1,83 +1,73 @@
 # Chapter 8 outline (scene by scene)
 
-**Working title:** "Customer Service." **Job in the book:** introduce Calidia and her shop, give Will his first real supplies, and plant the greedy-merchant thread when his Appraisal exposes a bad shipment.
+**Working title:** "Support Ticket." **Job in the book:** Will's first contact with the gods since the white void, the guild question and Sorriel's refusal to hide his skills, a trip home to check on the wolves, and the discovery that Teleport Lv. 2 lets him travel clothed.
 
-Target about 2,700 words across five scenes. Close third on Will, past tense. Lines marked *idea* are placeholders for you to rewrite in your own words.
+Target about 3,000 words across five scenes. Close third on Will, past tense. Lines marked *idea* are placeholders for you to rewrite in your own words.
 
 ## Starting state
 
 - Day 5, early morning, The Muddy Boot. Will has just trained behind the inn, and Tobin turned his punch aside. Appraisal on Tobin showed only his name.
 - Level 4, Health 150, Mana 84 max (full). Money: about 3 gold, 4 silver, 2 copper. Still owes the gate guard 3 copper.
-- Wearing Tobin's huge shirt. Room 304 paid for one night.
+- Wearing Tobin's huge shirt. Room 304 paid for one night. His newest Base is outside the walls, within sight of town. Teleport is Lv. 2 (since ch. 6), but he hasn't read its tooltip since.
+- Corand's offer to join the guild stands.
 
-## Scene 1: Breakfast (~500 words)
+## Scene 1: Breakfast (~500 words, drafted)
 
-**What happens:**
-- Will comes in from the yard and gets cleaned up again. Tobin is in the kitchen as if nothing happened.
-- Will tries to ask about the punch. Tobin deflects. (*idea:* "Eat your eggs.") Marry watches the two of them and says nothing, which tells Will plenty.
-- Hettie and Wren at breakfast. Wren asks if the wolves are real. (*idea:* Will says yes; Hettie rolls her eyes.)
-- Will pays for another night (8 copper) and asks Marry where to buy supplies. She sends him to Calidia's: new, small, honest.
+- Hettie brings eggs, sausage and toast. Will asks Tobin what he did before cooking at the inn: "This and that... Your eggs are getting cold." Marry watches and says nothing. (First instance of the Tobin running gag.)
+- Hettie and Wren: "bestest friends"; "The wolves know I can help them, so they don't hurt me."
+- To add: Will pays for another night (8 copper). He heads for the chapel he saw from the square (*I should visit before I leave*).
 
-**Purpose:** keeps the Tobin mystery alive without solving it, and hands Will to Calidia.
-
-**Beat to land:** Tobin's non-answer.
-
-## Scene 2: The shop and the tea (~500 words)
+## Scene 2: The chapel (~1,300 words)
 
 **What happens:**
-- Calidia's General Goods: small, very tidy, shelves only half full. General goods and some adventuring supplies, but no armor or weapons.
-- The smell of tea stops him dead in the doorway: his first familiar comfort since Earth.
-- Calidia: a cat beast woman, about 5 ft 8 in, slim, an orange braid, orange fur on her ears and tail, a shopkeeper's smock. She clocks him the moment he walks in (he doesn't notice her noticing).
-- The planned exchange. Will: "I'd give my right arm for some tea." Calidia: "Sorry. We only take arms with a lot more meat on them."
+- The chapel to the east: small, quiet, five statues or symbols for the five gods. Will kneels and prays; the white space opens and all five gods are there.
+- His first contact since the void. He finally asks the questions he's been saving.
+- The gods as the bible sets them: Aethron warm, Mossa teasing, Hesk terse, Sorriel literal as he explains the basics of magic, Kestra unconvinced.
+- The guild question: Will explains Corand's offer and the terms (skills recorded; answer the bell). The gods give opinions, not decisions (rule of interference).
+- Will asks Sorriel to hide his Teleport and Item Box skills. Sorriel's answer in three beats: (1) "Hide them where?"; (2) he could, but won't: Will's skills are his own, and hiding them for convenience would break the rule of interference; (3) a hint that Will could design a concealment effect himself, since it isn't offensive magic.
+- Will leaves resolved not to join the guild until he can hide them.
 
-**Purpose:** a memorable first meeting; establishes her teasing and his blind spot.
+**Series plants (from the outline's seeds):** Aethron's brief pause at a casual question; Sorriel's restriction on offensive spells mentioned but not explained; Mossa knowing more than she says (about the monsters) but saving it.
 
-**Beat to land:** the arm joke.
+**Purpose:** answers, a direction for Will's guild decision, and the gods' personalities on the page.
 
-## Scene 3: Haggling (~600 words)
+**Beat to land:** Sorriel's three beats, ending on the hint.
 
-**What happens:**
-- Will's list: a shirt of his own (or two), a cooking pot (finally a way to brew Wakeleaf, and now tea), salt, needle and thread, a waterskin, maybe a blanket.
-- Calidia haggles with obvious joy. Will, who hates haggling, holds his own badly.
-- She prices the tea to match how badly he wants it. He knows he's being played and pays anyway. (*idea:* *Price discrimination. Respect.*)
-- Will appraises a few items out of habit. They're all honest goods.
+## Scene 3: Out the gate (~300 words)
 
-**Purpose:** shows who Calidia is through what she loves doing, and gives Will the basic gear he's been missing since Chapter 3.
+- Will pays the guard the 3 copper he owes. (Optional: the guard is surprised he came back to pay; a Bert callback.)
+- He walks to his Base outside the walls.
 
-**Beat to land:** Will knowingly overpaying for the tea.
+**Purpose:** honest-dealing payoff from Ch. 7.
 
-## Scene 4: The bad shipment (~700 words)
-
-**What happens:**
-- A delivery arrives while Will is still there: crates of "Durnhold steel" knives and tools (the same goods a vendor was shouting about in the square in Ch. 7).
-- Calidia is about to pay. Will appraises one, and the window shows the truth. (*idea:* "Iron knife. Painted to look like Durnhold steel. Poor quality.")
-- He tells her quietly. She checks for herself, refuses the shipment, and the supplier leaves angry.
-- The supplier: see Decisions. Recommended: someone working for Mortimer Vane, so the snob from the gate is also the source of the fake goods, and it sets up his rumor in Ch. 17.
-
-**Purpose:** the outline's key Calidia beat (his Appraisal saves her from a bad deal), and the first thread of the greedy-merchant network.
-
-**Beat to land:** Calidia turning from teasing to sharp businesswoman in one second.
-
-## Scene 5: Aftermath (~400 words, end)
+## Scene 4: Home (~700 words)
 
 **What happens:**
-- Calidia asks how he knew. Will gives a half-answer (see Decisions).
-- She tears up the tea price. (*idea:* "The tea's on the house. Don't get used to it.")
-- He leaves with his supplies, a pot and real tea, and a reason to come back.
-- End on the first cup of tea, at the inn or behind it, tasting like home. Or end on Calidia watching him go, the one moment outside Will's head that shows she noticed him first (only if you allow a brief POV switch).
+- Out of habit, he stores his clothes in Item Box and teleports home (15 MP).
+- The pups and the mother are safe. Relief after the sleepless night. (Optional: one sign the roaring creature has been closer than he thought, such as fresh claw marks near the den; or keep it peaceful.)
+- While he's there he checks his status and finally taps Teleport. The Lv. 2 tooltip says he can now carry worn clothing. (*idea:* *Never skip the patch notes.*)
+- He tests it from home: dressed, teleports back to the Base outside town (15 MP), and arrives with his clothes on.
 
-**Purpose:** closes the first Calidia chapter warmly and sets up the chapel in Ch. 9.
+**Purpose:** pays off Ch. 7's worry about the wolves; ends the naked-teleport era.
+
+**Beat to land:** arriving fully dressed for the first time.
+
+## Scene 5: Back through the gate (~300 words, end)
+
+- He pays the gate fee again. The guard suggests joining the Adventurer's Guild: members don't pay the fee, because they help defend the town. Will now has an answer: not yet. (*idea:* *A loyalty program. Brakenford has discovered subscriptions.*)
+- He heads for Calidia's General Goods. End on the doorway: the smell of tea stops him dead (the hook into Ch. 9).
 
 ## Numbers to keep straight
 
-- Money out: 8 copper (second night), the supplies (a few silver), the tea (overpriced, then free).
-- Mana: Appraisal casts at 1 each. Full at the start of the day.
-- Tobin's shirt: Will can finally buy his own; does he give Tobin's back to Marry?
+- Money out: 8 copper (second night), 3 copper (debt to the guard), 3 copper (re-entering town).
+- Mana: 30 for the round trip home. 84 at the start of the day, about 54 left for Ch. 9.
+- Teleport Lv. 2: starting cost still 15 MP; now carries worn clothing (boots included). Anything else still goes in Item Box.
 
-## Decisions to make
+## Decisions (settled)
 
-1. **Who is the supplier?** Recommended: Mortimer Vane's driver or wagon, so the gate scene pays off and Ch. 17 has history. Alternative: an unnamed supplier who works for Mortimer.
-2. **What's fake?** Recommended: "Durnhold steel" that is painted iron (a callback to the square). Alternative: fake Manawort tea that's plain leaves.
-3. **How does Will explain knowing?** Is Appraisal a known, uncommon skill (he can admit it), or does he keep it quiet like Item Box ("Bad steel rings wrong")?
-4. **Tobin at breakfast:** a single deflection, or a hint of his past (a scar, a soldier's habit)?
-5. **Ending:** the first cup of tea (Will's POV), or a short glimpse of Calidia noticing him?
+1. Chapel comes right after breakfast; the wolf check comes after the chapel.
+2. Sorriel answers in three beats: literal, refusal, hint.
+3. Teleport Lv. 2 carries worn clothes; Will learns it from the updated tooltip and tests it from home.
+4. The guard's guild suggestion comes on re-entry, after the gods.
+
+**Still open:** which questions Will asks the gods beyond the guild (his family on Earth? the body? the roar?), and any sign of the roaring creature near the den.

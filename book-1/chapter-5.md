@@ -56,7 +56,11 @@ Will looked back down the blood trail toward the mother. It didn't lead away fro
 
 Carefully, Will picked up each of the pups and set them on the wolf. He carried all of them back to his camp. He set the mother wolf to the side of his spot at the fire. Then placed the pups beside her. He got another fire started. Then sat down to watch over the wolves. Will knew that he needed something to feed the pups, but all he had were fruits, nuts, herbs, and roe. *Wait. That's it.*
 
-Will got up and searched around for something to use like a plate. He found a loose section of bark on a fallen tree. Pulling it free, he took it back over to his fire and took the roe out. He put it on the smooth side of the bark and used the knife to mash it into a paste. Then he put some of the paste on his finger and moved his finger in front of one of the pups. They sniffed it then licked his finger. They didn't have much strength, so when it opened its mouth, Will pushed his finger with the roe paste in. The pup spent several seconds licking his finger, then fell asleep. Will repeated the same process with each pup. If the pup finished and wanted more, then Will would give them more. Eventually each pup fell asleep lying beside their mother. Not knowing what else to do, Will tried the same thing with the mother. Even though she was asleep, she could still smell the roe paste. One eye fluttered open, and she licked his finger clean. Will got more and kept going until the mother fell asleep again.
+Will got up and searched around for something to use like a plate. He found a loose section of bark on a fallen tree. Pulling it free, he took it back over to his fire and took the roe out. He put it on the smooth side of the bark and used the knife to mash it into a paste.
+
+Then he put some of the paste on his finger and moved his finger in front of the smallest of the pups, the one with the lightest coat. It sniffed it, then licked his finger. They didn't have much strength, so when it opened its mouth, Will pushed his finger with the roe paste in. The pup spent several seconds licking his finger, then fell asleep. Will repeated the same process with the other two: the biggest, whose coat was so dark it was almost charcoal, and the middle pup, with one white sock. If the pup finished and wanted more, then Will would give them more. Eventually each pup fell asleep lying beside their mother.
+
+Not knowing what else to do, Will tried the same thing with the mother. Even though she was asleep, she could still smell the roe paste. One eye fluttered open, and she licked his finger clean. Will got more and kept going until the mother fell asleep again.
 
 Will took a few minutes to walk over to the stream and clean up. Dusk was approaching and Will was hungry, but he didn't feel comfortable leaving the wolves alone yet. He walked back to the fire and leaned against his seat with the mother wolf and pups sitting beside him.
 
@@ -108,7 +112,7 @@ By midafternoon, the mother looked to be doing better, so Will checked. *Apprais
 
 *No "Infected." Finally.*
 
-Will reached out to put his hand on the mother. She growled, but didn't bite him. Then he cast Healing. He felt a wave of dizziness wash over him. Her eyes widened, then she stood up. She walked around and sniffed at her bandage.
+Will reached out to put his hand on the mother. She growled, but didn't bite him. Then he cast Healing. He felt a wave of dizziness wash over him. Her eyes widened, then she stood up. She walked around and sniffed at her bandage. He noticed that her left ear had a notch taken out of it. Her gray coat had a darker saddle across her back. When he untied the bandage, a pale, hairless scar ran across her hind leg where the wound had been. Her eyes were a beautiful golden color.
 
 She looked at Will, then at the pups and back to Will. Will nodded and she ran off into the woods. *I'll watch the kids, honey. You have fun with the girls.*
 
