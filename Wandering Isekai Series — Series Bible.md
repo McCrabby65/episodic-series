@@ -2,6 +2,23 @@
 
 Dec 1, 2026 · @Paul
 
+- [Premise](#premise)
+- [Series engine and format](#series-engine-and-format)
+- [The hero](#the-hero)
+- [The pantheon](#the-pantheon)
+- [Races](#races)
+- [Dragons](#dragons)
+- [Magic](#magic)
+- [The body's mystery](#the-bodys-mystery)
+- [Series arc and early book sketches](#series-arc-and-early-book-sketches)
+- [Open questions](#open-questions)
+- [Character descriptions (as written in Book 1)](#character-descriptions-as-written-in-book-1)
+  - [William "Will" Rowe](#william-will-rowe)
+  - [The gods (ch. 2 and ch. 8)](#the-gods-ch-2-and-ch-8)
+  - [The wolves](#the-wolves)
+  - [Brakenford](#brakenford)
+  - [Not yet described on the page](#not-yet-described-on-the-page)
+
 ## Premise
 
 A man from Earth dies in an odd accident before his time and gets a second life in another world, in a stranger's body, with a god watching over him. The world is called Myrrhen.
@@ -70,7 +87,7 @@ An Earth man with practical skills, living in a borrowed adult body, who would r
 - His sister texts the family chat ("Did you drown?"); Will says she thinks she's his mother most days.
 - Will told Josh he had "retired from dating" after an "undefeated record of rejections."
 
-**Family on Earth:** a loving family: both parents, an older sister and a younger brother. They all got along well and kept in touch.
+**Family on Earth:** a loving family: both parents, an older sister, Rachel, and a younger brother, Danny (named in ch. 7, when Wren's tagging along reminds Will of him). They all got along well and kept in touch.
 
 **Dating:** he had no girlfriend when he died; he had given up on dating after too many rejections.
 
@@ -163,6 +180,8 @@ The world has five races: humans, dwarves, elves, beast people and half-elves. T
   - The elven kingdom is Aelindar, favored by Mossa.
 - That theocracy invented a new god, Veritas, who doesn't actually exist, to control its people better.
 
+**Currency (decided):** four coins, no "large" coins. 10 copper = 1 silver; 10 silver = 1 gold; 100 gold = 1 platinum. Rough feel: copper ≈ $1 (a bowl of stew, a loaf of bread); silver ≈ $10 (a shirt, a night at Marry's with dinner); gold ≈ $100 (good boots, a month's rent, a decent knife); platinum ≈ $10,000 (merchant deals and noble purchases; most people never see one). Coins only, with no kingdom-specific names for now. Possible gag: *Base ten. Finally, something in this world that makes sense.*
+
 The name Veritas means "truth" in Latin, an irony for a god who doesn't exist.
 
 **Idea, not decided:** there could be other kingdoms on a different landmass, like Europe and the Americas, and the two may not know about each other.
@@ -205,26 +224,30 @@ All magic takes mana, and each caster chooses where it comes from.
 
 **William's magical growth:** his potential for magic is enormous, but he arrives at the lowest level. Sorriel explains the basics of how magic works but won't teach him anything; William has to figure it out on his own. His biggest magical limitation is his imagination, which works two ways: it expands how he can use the spells he has, and with enough understanding of how an effect would work, he can design entirely new spells, always within Sorriel's no-offensive-magic restriction.
 
-**Scene idea:** William's first teleport. He doesn't have enough mana to bring anything beyond his physical body, so he arrives without weapons, clothes or shoes.
+**Scene idea:** William's first teleport. He doesn't have enough mana to bring anything beyond his physical body, so he arrives without weapons, clothes or shoes. (Used in Book 1, ch. 5.)
+
+**Teleport Lv. 2 (decided):** at Lv. 2 Teleport carries worn clothing (boots included); anything else still goes in Item Box, which always travels with him. Starting cost stays 15 MP. The Teleport tooltip updates to say so. William reached Lv. 2 in ch. 6 but kept stripping out of habit because he never re-read the tooltip; he notices it while checking his status at home in ch. 8 and tests it by teleporting back to his Base outside Brakenford fully dressed.
+
+**William's status in ch. 8 (at home, after the teleport):** Level 4, Health 150/150, Mana 69/84, title Den Father. Skills: Martial Arts Lv. 5, Item Box (no level), Appraisal Lv. 5 (reached from all the appraising in ch. 7), Healing Lv. 2, Teleport Lv. 2, Create Base Lv. 1.
 
 **Status screen and skills (settled in Book 1, ch. 3):**
 
-- The status screen shows Name, Race, Level, Health, Mana and Skills. Tapping a skill shows a one-line tooltip with its mana cost. The gods' blessings and Bram's gift do not appear.
-- Character level and skill levels are separate. Character level grows with overall experience and is what appraisal compares against. Skill levels run 1–10 and grow with practice.
-- William at the start: Level 1, Health 120/120, Mana 30/30. Skills: Martial Arts (Lv. 4), Item Box, Appraisal, Healing, Teleport and Create Base (all Lv. 1).
+- The status screen shows Name, Race, Level, Health, Mana and Skills, plus a Titles line once he has earned one (first appears in ch. 6). Tapping a skill shows a one-line tooltip with its mana cost. The gods' blessings and Bram's gift do not appear. Status also has an Occupation field (decided, ch. 7). Like Titles, it only shows when it has a value: William has no occupation yet, so it doesn't appear on his own screen. When Appraisal reads a lower-level person, he sees their full status, Occupation included (e.g. tool vendor, farmer, traveling trader). Origin is not a status field; where someone or something is from comes from appraising their goods (e.g. tools made in Durnhold) or from what people say. Payoff to save: the first time an Occupation line appears on William's own status.
+- Character level and skill levels are separate. Character level grows with overall experience and is what appraisal compares against. Skill levels run 1–10 and grow with practice. Item Box is the exception (decided, ch. 8 planning): it has no level, and its range and capacity grow only with mana.
+- William at the start: Level 1, Health 120/120, Mana 30/30. Skills: Martial Arts (Lv. 4), Appraisal, Healing, Teleport and Create Base (all Lv. 1), and Item Box (no level).
 - Baseline: an average Level 1 human has about 100 Health and 10–20 Mana.
 - Mana grows with practice and with pushing close to empty. William's potential shows in how fast it grows, not in the starting number. Mana recovers with rest.
 
-**Mana growth (daily):** max mana grows overnight based on how much William spent that day: at least half his max gives +1, all of it gives +2. On his first day he spent 13 of 30, so his max stayed at 30 the next morning (ch. 4).
+**Mana growth (daily):** max mana grows overnight based on how much William spent that day: at least half his max gives +1, all of it gives +2. Any mana spent counts toward growth, whatever it was spent on and whether or not the spell worked: failed casts and repeat uses with no effect (appraising the same rock again) still drain mana and still count. Skill leveling is stricter (see Skill leveling): real attempts count, failures included, but repeat uses with no real effect don't. So appraising the same pup twice helps mana growth but does nothing for Appraisal's level. On his first day he spent 13 of 30, so his max stayed at 30 the next morning (ch. 4).
 
 **Skill leveling:**
 
 - Skills level up after a growing number of uses, on a ×1.5 curve: 10, 15, 23, 34, 51, 76, 114, 171 and 256 uses to reach Lv. 2 through Lv. 10 (about 750 uses in all).
 - Only uses with a real effect count (appraising the same rock over and over, or healing a cut that's already healed, doesn't). Failed attempts still count.
-- Martial Arts progresses through practice, not casting.
+- Martial Arts progresses through practice, not casting. One full practice session (a set of forms or drills) counts as 1 use; a real fight counts for more (roughly 3–5 uses, depending on how hard it was). By the end of ch. 5 he has about 25 of the 34 uses needed for Lv. 5; the Thornback Boar fight in ch. 6 pushes him to Martial Arts Lv. 5.
 - Progress shows on the status screen as a bar under each skill, labeled with the current level on the left and the next level on the right, with no use counts. A bar appears only once a skill has some progress (so it wasn't on William's first status screen in ch. 3).
 - William works it out himself: in ch. 4 he sees partly filled bars, then counts uses until a skill levels at exactly ten and the next bar fills more slowly.
-- Ideas for what levels do: Healing handles light wounds at Lv. 1–3, medium at 4–6, severe at 7+; Appraisal shows more detail at each level; Item Box and Teleport could get cheaper or faster (not yet decided).
+- Ideas for what levels do: Healing handles light wounds at Lv. 1–3, medium at 4–6, severe at 7+; Appraisal shows more detail at each level; Teleport could get cheaper or faster (not yet decided).
 
 **Mana costs:**
 
@@ -243,18 +266,12 @@ All magic takes mana, and each caster chooses where it comes from.
 
 - The opening is a black square that William can place anywhere within range. Range is about 10 feet at 30 mana and grows with mana.
 - Living things pass straight through the opening without being stored.
-- Retrieved objects come out wherever the opening is, which is how he drops rocks from height.
+- Retrieved objects come out wherever the opening is, which is how he drops rocks from height. The Item Box always goes wherever William goes, teleports included; the story doesn't need to say so.
+- William keeps Item Box secret in public (decided, Book 1 ch. 7). Before Brakenford's gate he wraps the Thornback's tusks and spines in the rags of his shirt and carries the bundle openly. He only uses Item Box where nobody can see.
 - Trying to store something too large fails with a sharp headache.
 - Anything non-living that passes through the opening is stored. Only whole, separate objects can be stored: a branch still on a tree won't go in (this could come up in passing in ch. 4).
 
-**Myrrhen plants so far:**
-
-- duskberry (looks like a blueberry; poisonous, rarely fatal), 
-- dreamcap mushroom (hallucinogenic; possibly useful for medicines),
-- bitterroot berry (shriveled, green and ugly; edible and very sour),
-- silverleap (a salmon-like fish that leaps upstream to spawn; edible when cooked) and its roe (edible), tinder fungus (catches sparks readily),
-- quartz (strikes sparks against steel),
-- brightwort (medicinal; chewed into a poultice, it draws out infection; found in ch. 5).
+**Myrrhen plants so far:** duskberry (looks like a blueberry; poisonous, rarely fatal), dreamcap mushroom (hallucinogenic; possibly useful for medicines), bitterroot berry (shriveled, green and ugly; edible and very sour), silverleap (a salmon-like fish that leaps upstream to spawn; edible when cooked) and its roe (edible), tinder fungus (catches sparks readily), quartz (strikes sparks against steel), brightwort (medicinal; chewed into a poultice, it draws out infection; bitter, and it numbs the tongue; found in ch. 5). Also found in ch. 5, from the name bank below: knitbone, clotmoss, sleepwort (used to sedate the pack wolf, hidden in a fish stomach) and wakeleaf (chewed every morning as a coffee substitute; tastes awful).
 
 **Name bank (not yet used in the story):** plain two-word English names, like the plants above, so the name hints at what it is.
 
@@ -298,12 +315,40 @@ All magic takes mana, and each caster chooses where it comes from.
 
 **Healing limits:** Healing closes wounds and mends tissue, but it does not cure infection, poison or disease. Those need cleaning, medicine (herbs found with Appraisal) or, eventually, a separate spell William invents. William learns this the hard way in ch. 5, when the thin wolf's healed leg turns out to be infected.
 
-**Healing range (settled in Book 1, ch. 4):** Healing works at a distance, but distance costs more and works less well. Touch is the cheapest and most effective (base cost, 2 MP for a small cut). At a few feet it costs about double; near the ~10 ft limit, about triple. The range grows with mana or Healing level. This is why William sags with exhaustion after healing the thin wolf from across the fire in ch. 4. In ch. 5 he's low on mana with her near death, so he has to touch her to afford the heal, which is how he gets bitten. He can work the rule out himself: "Healing from across the fire cost me almost everything. Healing my own hand cost two. Distance is expensive."
+**Healing range (settled in Book 1, ch. 4):** Healing works at a distance, but distance costs more and works less well. Touch is the cheapest and most effective (base cost, 2 MP for a small cut). At a few feet it costs about double; near the \~10 ft limit, about triple. The range grows with mana or Healing level. This is why William sags with exhaustion after healing the thin wolf from across the fire in ch. 4. In ch. 5 he's low on mana with her near death, so he has to touch her to afford the heal, which is how he gets bitten. He can work the rule out himself: "Healing from across the fire cost me almost everything. Healing my own hand cost two. Distance is expensive."
+
+**Appraisal on the dead:** a carcass is an object, so Appraisal reads it fully. But details that depend on a living creature William can't read show as ???, e.g. "Cause of death: ???" when the killer outranks him (ch. 5, the Thornback Boar).
+
+**Appraisal on coins and goods (ch. 7):** item windows can show value. That's how William learns the currency without asking: "Gold Coin / Worth 10 silver" and "Silver Coin / Worth 10 copper." His reaction: *Base 10! Finally, something in this world makes sense.* The Thornback parts sold to the guild for about 3 gold 5 silver (tusks 2 gold, spines 1 gold 5 silver). Appraisal on people (ch. 7): William reads lower-level people freely and often, Occupation included: the whole gate line, Mortimer, and an entire common room to drain his mana at night (he stops at 3 mana so he doesn't pass out in public). Higher-level people show only their name and question marks (Tobin).
+
+**The guild question and hiding skills (Book 1, ch. 7–9):** William turns down Corand's offer in ch. 7 and decides in ch. 8 to ask the gods before answering again. In the ch. 9 prayer he asks Sorriel to hide his Teleport and Item Box skills. Sorriel answers in three beats (decided): first literally ("Hide them where?"); then that he could, but won't, because William's skills are his own and hiding them for convenience would break the rule of interference (unlike the blessings, which were Sorriel's gifts); then a hint that William could design a concealment effect himself, since concealment isn't offensive magic. William resolves not to join the guild until he can hide them. After ch. 9 (likely ch. 10) he talks to Corand in private and explains some of his concerns (skills he'd rather not see in a ledger, without naming them); Corand is willing to wait and helps with knowledge (how registration reads a status, what's recorded, who can see it). A sealed record is not a solution (decided): guild officials of higher rank than Corand can read any member's skills, and possibly the nobility too, so William must build the concealment himself. Why it matters: Teleport and Item Box together are exactly what a noble or an army would want to conscript. Open: whether guild registration reads status (e.g. a registration stone), and whether William's concealment, when he builds it, works against registration only or against Appraisal in general.
+
+**Bases so far:** "home," William's lean-to camp in the Marant forest near the den, set in ch. 5. A carved sign leans against the lean-to: "There's no place like 127.0.0.1." The rapid: a second base on a flat rock beside the river, about a mile from "home," set in ch. 5 for William's first teleport. He kept back exactly 20 mana (5 for the base, 15 for the jump) and arrived at "home" naked, with his clothes, boots and dagger left on the rock (clothes count as cargo). Out of mana, he had to walk the mile back for them.
+
+No Base in the inn room (ch. 7): William can't set a Base in his rented room at Marry's inn. The reason is still open (a rule such as open ground only, or just the risk of being seen vanishing).
+
+**Monsters so far:** Thornback Boar (a boar far bigger than normal, with a ridge of thick spines down its back). One was found dead in ch. 5, torn open by claws as wide as William's hand; whatever killed it is higher level than him and is probably what killed the thin wolf's mate. A live one attacked William in ch. 6: the size of a small horse, its spines rattle as it runs, and it stinks of musk. Appraisal read it as "Panicked. Fleeing." Its hide is too thick for his club or knife; he killed it by dropping rocks from Item Box (a waist-high rock broke its back, a second drop finished it). He gave the carcass to the wolves.
+
+**The Grimwood (named in ch. 7):** the forest upriver where William lives, a little over thirty miles from Brakenford. Locals think it's a terrible place to live: "full of wolves, wild beasts and fierce monsters." Marry's reaction: "In the Grimwood? On purpose?" William didn't know it had a name. His camp "home" and the wolf den are there.
+
+**Brakenford (first town, ch. 6):** downriver from home, beside the river, reached by a cart track; tree stumps and chimney smoke give it away first. Dozens of buildings inside a wooden palisade wall. One gate, where guards question each person in line before letting them in. From the rise above it you can hear voices, a hammer ringing and a dog barking. The gates close at night, so a Base outside the walls is useless after dark (why William sets a hidden Base outside town in ch. 11). Gate fee: 3 copper each time you enter; Adventurer's Guild members don't pay it, because they help defend the town (the guard points this out to William in ch. 8 when he pays a second time). Gate guards keep a log (names, descriptions, unusual events); one guard, Bert, is "deaf as a post." The roars: the roar at the end of ch. 6 was heard by everyone at the gate ("Everybody heard that. Well, maybe not Bert"), and the guard logged it; William guesses it's what spooked the Thornback. Market: a fruit seller under a purple awning sells sunplums, three for a copper. Regulars: Marry runs the inn, The Muddy Boot (cheap, clean, great food; Gilda recommends it in ch. 7); her husband Tobin is the cook (taller than William and broad enough to fill a doorway, arms twice as thick as his; Marry teases that he "ain't much to look at," and he shouts "I heard that" from the kitchen; his old shirt, far too big, is the one Marry gives William). Tobin is secretly formidable: at dawn in ch. 7 he casually redirected William's punch mid-form, and William's Appraisal showed only his name, with every other field as question marks, so he is higher level than William. Running gag (decided): whenever William sees Tobin, he asks a leading question about Tobin's past, and Tobin deftly avoids it. Keep it to about one exchange per inn visit; let William's questions get sneakier and Tobin's dodges smoother (changing the subject, a chore, turning the question back on William). Optional: each time William levels up he re-appraises Tobin and still gets only his name and question marks. Payoff saved for a later book (decided): not during the Book 1 wave, because William won't stick by Tobin at the cost of protecting others. First instance: asked in ch. 8 what he did before cooking, he says only "This and that... Your eggs are getting cold." His backstory is still open (retired adventurer, ex-soldier or martial artist?); a possible sparring partner on later trips; their daughters are Hettie (nine; bossy and practical like her mother, carries plates, scolds her sister) and Wren (seven; small, quick, fearless, always peeking around corners, the one who asks about his ears). The Muddy Boot: a three-story building with a muddy boot on its sign; 8 copper buys a night's lodging and two meals. Marry is in her thirties, with black hair in a braid, a simple dress with the sleeves rolled up, and an apron; her first words to Will: "You're a poor substitute for the door, boy." Adventurer's Guild (ch. 7): a stone building off the town square; its sign shows crossed swords and a monster painted only in outline. Inside, the main room is wider than deep: a long counter with a section per clerk, tables on the right where adventurers eat, a half-finished bar on the left ("Coming soon, The Adventurer's Guild Bar"; Will: "Classic vaporware."), and a notice board with three notices. Gilda: clerk, early twenties, friendly; gives Will directions on paper. Corand: Guildmaster, in his fifties, average height, still muscular, graying beard, an old scar across the back of one hand; offered Will registration ("could start at least two ranks up"), and the offer stands. Percival Dragonbane: shiny armor, tells farmhands he "clove the head from the evil dragon in one mighty swing." Mortimer Vane: a well-dressed merchant with gaudy rings and a handkerchief held to his nose; rides a fancy wagon with a rugged driver. Behind William in the gate line (ch. 7), he calls him a "half-elf savage," "indecent" and says he "smells like wet dog" (William: "It's wolf, get it right."). Status: Human, Merchant, Level 2, Health 96/100, Mana 11, Haggling Lv. 7, Persuasion Lv. 5. He is the merchant who spreads the false dragon rumor in ch. 17. He is also behind the fake goods (decided): his Brakenford distributor, Ansel Pell (thin, oily smile, ink-stained ledger, always in a hurry), tries to sell Calidia kitchen knives with "Durnhold Steel" painted on them in ch. 8. William's Appraisal shows painted iron; Pell insults him and threatens to stop supplying her shop; William fetches the dwarf tool vendor from the gate line, Tannid Ashhand (about four and a half feet tall, built like a bodybuilder, a beard with small braided sections; sells Durnhold tools), who confirms dwarves don't make kitchen knives except for their own use and offers to supply Calidia with real tools instead. Afterward William tells Calidia he has the Appraisal skill and asks her to keep it private (she is the first person in Myrrhen who knows). She immediately offers a deal: tea every week if he comes in and appraises her shipments. He agrees; this is his standing reason to return to Brakenford, and it feeds the ch. 23 routine of restocking at her shop. Dwarves (Durnhold): make tools and fine metalwork, but not everyday cutlery for export, so "Durnhold kitchen knives" are an obvious scam to anyone who knows dwarves. The scheme is wholly Mortimer's; the distributor just carries it out. Calidia knows Pell's goods are Mortimer's: refusing them means standing up to his network, which is why Pell's threat to cut off her supply matters to a new shop. A snob, not a sign of kingdom-wide prejudice against half-elves; most people in Marant don't care.
+
+**William at the end of ch. 6:** Level 4, Health 150. Martial Arts Lv. 5 (from the boar fight), Teleport Lv. 2, other skills unchanged from the end of ch. 5. His shirt finally fell apart (the rags are in Item Box), so he arrives at Brakenford shirtless. A roar from behind him, upstream toward home, ends the chapter. In Item Box: the Thornback's tusks and loose spines (to sell in town), and the rags of his shirt. He estimates the wolves are over thirty miles from Brakenford (about 3½ days of walking at 10–15 miles a day).
+
+**William at the end of ch. 7:** Mana max 84 (+2 overnight after he drained it on Appraisals). Money: about 3 gold, 4 silver, 2 copper (sold the Thornback parts for 3 gold 5 silver; paid 8 copper at The Muddy Boot; Marry refused payment for the shirt). Still owes the gate guard 3 copper. Wearing Tobin's oversized old shirt. Has room 304 at The Muddy Boot for one night. Has learned the Grimwood's name and reputation. Turned down Corand's offer to join the guild (the offer stands).
+
+**Formatting conventions:** Appraisal and status windows are blockquotes: title, a divider, then one short fact per paragraph. In-world signs and writing are blockquotes with a single plain line and no divider. "Base" is capitalized when it means a spot made by Create Base ("the Base by the rapid," "Base circles"); lowercase for everyday meanings ("home base," "base camp").
+
+**Timeline and season (Book 1):** ch. 3 is day 1; ch. 4 is day 2; ch. 5 covers day 3 to several weeks later. By the end of ch. 5 the salmon-like silverleap have finished spawning and autumn is setting in. Mana: 30 (days 1–2), 32 (day 3), 34 (day 5), 42 four mornings later, then +2 a night for the following weeks: 76 when he leaves "home" at the end of ch. 5 (about 17 days of emptying it nightly). Skill levels when he leaves: Martial Arts Lv. 4, Appraisal Lv. 4, Healing Lv. 2, Teleport and Create Base Lv. 1 (one teleport and two bases so far). Character Level 3, Health 140/140, title: Den Father. Healing lags because it only levels when there's something to heal. William has no pot or container yet, so he can't brew or boil anything.
+
+**Character level (decided):** character level grows with overall experience (fights, firsts and hard-won achievements), not with a count of skill level-ups. There is no visible progress bar beside it: skills have bars, his own level doesn't (possible gag: "Who designed this UI?"). Levels come when the story earns them. Each character level adds +10 Health. Mana does not grow with character level; it grows only through daily use (see Mana growth). Character level is what Appraisal compares against. He is Level 3 with 140 Health when he checks his status at the start of ch. 6, and the Thornback fight takes him to Level 4, Health 150, shown or noticed by ch. 7.
+
+**Titles (decided):** titles appear on a Titles line of the status screen, each with a one-line tooltip like the skills. They are mostly flavor with at most a small effect, never real power. They follow the rule that William befriends animals but doesn't tame them. First title: **Den Father**, earned by caring for the wolf family; tooltip along the lines of "Trusted by a wolf family. Wolves are less likely to attack you." Will's reaction: he is not their dad. The effect could matter if wolves are caught up in the monster wave. Possible later thread: he asks Mossa whether she gave it to him.
 
 **The wolves (Book 1):**
 
-- **The thin wolf:** female, an outsider to the local pack, emaciated, with an injured hind leg. Her mate was killed and she was hurt, likely by monsters displaced by the new dungeon. She has three starving pups hidden in a den nearby (revealed in ch. 5). William feeds her and heals her leg at the end of ch. 4, sealing in an infection.
-- **The local pack:** attacked William's camp on his second night, drawn by fish guts. William broke one wolf's hind leg with a dropped stone; it limped off after the pack. A possible thread for healing and reconciliation later.
+- **The thin wolf:** female, an outsider to the local pack, emaciated, with an injured hind leg. Her mate was killed and she was hurt, likely by monsters displaced by the new dungeon. She has three starving pups hidden in a den nearby (revealed in ch. 5). William feeds her and heals her leg at the end of ch. 4, sealing in an infection. In ch. 5 he drains it, packs it with brightwort, and only heals her once Appraisal no longer shows "Infected"; she bites him once, then trusts him enough to leave the pups with him while she hunts, and brings him a rabbit. The pups were about five or six weeks old, still nursing, and he fed them mashed roe. When William leaves at the end of ch. 5, the family stays at "home."
+- **The local pack:** attacked William's camp on his second night, drawn by fish guts. William broke one wolf's hind leg with a dropped stone; it limped off after the pack. Left behind by the pack and starving, it hung around William's camp in ch. 5. He sedated it with sleepwort, set the leg and healed it (his 10th heal, Healing Lv. 2). The next night the pack's howls faded into the distance, which he reads as a truce.
 
 Casting a spell is done through visualization. Magic is common among the people of the world, but most can only cast very simple spells, such as tying shoes, cleaning glass or polishing metal.
 
@@ -330,6 +375,7 @@ The body belonged to a half-elf from a distant country, not the area where the h
 - Elves don't die often enough to be an option.
 - A dwarf's body would force William to relearn his body mechanics.
 - The half-elf was similar in build and height to William's original body.
+- Language: Bram's body knew the language, so William knows it too. Aethron explained this in the white void (Book 1, ch. 2). First used with people at Brakenford's gate (ch. 7).
 
 **Clues to plant in early books:**
 
@@ -376,3 +422,48 @@ William can teleport back to Marant between books, so Calidia and her shop stay 
 - [x] The romance: who the love interest is, and how it develops across the books
 
 * [x] Fallen sixth god (Enarius): which gods besides Aethron know the relic is the seal, what became of the dwarven crafter who built the relic, and whether the Dominion's current leaders know about the founders' deal
+
+## Character descriptions (as written in Book 1)
+
+Pulled from the chapter text through ch. 8. This records what readers have actually been told; the appearance notes elsewhere in the bible are the plan. Where the two differ, the chapter wins unless the chapter is changed.
+
+### William "Will" Rowe
+
+- **On Earth (ch. 1):** a software developer taking a whitewater kayaking class on the Nantahala; no physical description given.
+- **As a half-elf (ch. 3):** taller than he used to be, enough that his center of gravity feels wrong; pointed, sensitive ears ("straight out of Lord of the Rings"); long, light brown hair in a single braid; gray-blue eyes; a more angular face than his old one; callused, strong hands; flexible and fast, with much better stamina.
+- **Starting clothes (ch. 3):** a plain shirt, a light jacket, pants and boots, "the kind of thing a traveler would wear"; a belt with an empty pouch and a dagger. The cloth was rough but worn soft and smelled faintly of woodsmoke "and of someone else."
+- **Clothing since:** cut both sleeves off for bandages (ch. 5); the shirt fell apart in ch. 6 and he arrived at Brakenford shirtless; wears Tobin's oversized old shirt from ch. 7 (it falls a foot below his belt and is wide enough for him and both girls).
+
+### The gods (ch. 2 and ch. 8)
+
+- **Aethron (ch. 2):** a tall man with a kind face who looks to be in his early fifties; salt-and-pepper hair, a short beard, a simple white linen robe. A deep, warm voice that seems to come from everywhere. When something "older than anger" crosses his face, the white void seems to stretch away.
+- **Hesk (ch. 8):** a man in leather armor who looks to be in his forties, very muscular, with a sword at his hip; brownish-red hair, clean-shaven; a serious expression and a presence that makes Will think of epic battles. (Will: "He's probably the life of the party.")
+- **Sorriel (ch. 8):** wears glasses; short brown hair graying at the temples; a simple shirt, pants and boots under an open-front robe (Will thinks of a doctor's coat with pockets for prescription pads); looks like someone who designs and builds things. No ink stains on his hands this time. Tilts his head when he takes something literally.
+- **Mossa (ch. 8):** a beautiful woman who looks only a few years older than Will; a simple shirt and pants; barefoot, her feet stained green toward the soles; a little shorter than Will, with braided auburn hair. Will immediately thinks of his sister Rachel.
+- **Kestra (ch. 8):** a girl who looks to be in her mid to late teens; short blond hair; a simple shirt, pants and boots under a worn traveler's long coat; seems to have a lot of bottled energy.
+
+### The wolves
+
+- **The mother wolf (ch. 4–5, 8):** first seen as the injured wolf limping after the pack, much thinner than the others, ribs showing through her fur; the pack leader snaps at her. Once healed (ch. 5): a gray coat with a darker saddle across her back, a notch taken out of her left ear, golden eyes, and a pale, hairless scar across her hind leg where the wound had been (Will sees it when he unties the bandage). Appraisal reads her as Gray Wolf. Communicates by looks, huffs and headbutts ("Honey, I'm home" gets a huff).
+- **The pups (ch. 5–8):** three of them, found curled in a hollow under tree roots, so thin Will could see their ribs; about five or six weeks old in ch. 5, roughly three to four months by ch. 8. Appraisal reads them as Gray Wolf Pup. Told apart by their coats (ch. 5, when Will feeds them roe paste): the smallest has the lightest coat and is the one that chews on Will's finger; the biggest has a coat so dark it is almost charcoal; the middle pup has one white sock. Planned personalities for ch. 8: the small one chews everything (fingers, bootlaces, sticks) and is the most attached to Will; the charcoal one is bold and pounces on everyone; the white-sock one hangs back and watches, like its mother. Will doesn't name them yet.
+- **The pack leader (ch. 4):** a larger wolf that charges and stops short, growling, then huffs and leads the pack away.
+- **The injured pack wolf (ch. 4–5):** the wolf whose rear leg Will broke with a dropped stone; left behind by the pack, starving, until Will set and healed the leg.
+
+### Brakenford
+
+- **Marry (ch. 7):** looks to be in her thirties; black hair pulled back in a braid; a simple dress with the sleeves rolled up and an apron over it. Her opener: "You're a poor substitute for the door, boy." In ch. 8 she watches with a mug and rag frozen in her hands, one eyebrow up.
+- **Tobin (ch. 7–8):** wears an apron; arms easily twice as thick as Will's; taller than Will and broad enough to fill a doorway. Marry: "Tobin ain't much to look at, but his cooking is the best in town." In ch. 8 he leans out of the kitchen with a spatula in one big hand, heat and smoke behind him, his apron dusted with flour. Appraisal shows only his name and ???.
+- **Hettie and Wren (ch. 7–8):** no physical description yet. Hettie plants her hands on her hips; Wren bounces on her toes, wide-eyed, and pats an invisible wolf.
+- **Gilda (ch. 7):** a woman in her early twenties at the Adventurer's Guild counter.
+- **Corand (ch. 7):** a man in his fifties, of average height and still muscular, with a graying beard and an old scar across the back of one hand.
+- **Percival Dragonbane (ch. 7):** a man in very shiny armor, telling two young farmhands how he "clove the head from the evil dragon in one mighty swing."
+- **Mortimer Vane (ch. 7):** a well-dressed man riding in a fancy wagon behind a team of horses, beside a rugged driver; wears several gaudy rings and holds a handkerchief to his nose.
+- **Tannid Ashhand (ch. 7, unnamed on the page):** a dwarf tool vendor in the gate line; taller than Will expected, around four and a half feet; built like a bodybuilder rather than stocky; a beard with small braided sections.
+- **Bert (ch. 7):** a gate guard, "deaf as a post." No physical description.
+- **The gate guard Will owes (ch. 7–8):** unnamed, no physical description yet.
+- **Crowd details (ch. 7):** three adventurers in mismatched leather armor (spear, sword, bow); a sunplum seller in a bright stall with a purple awning; a mother who covers her young daughter's eyes as shirtless Will walks by.
+
+### Not yet described on the page
+
+- **Calidia:** the bible's plan is a fox-like beast person, about 5 ft 8 in and slim, with orange hair kept braided and orange fur on her ears and tail, in a shirt, pants, boots and a shopkeeper's smock. Marry calls her "a sweet girl." She first appears in ch. 9.
+- **Josh** (ch. 1), **Rachel** and **Danny** (Will's sister and brother), and **Ansel Pell** have no physical description in the chapters yet.
