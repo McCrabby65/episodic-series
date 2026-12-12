@@ -10,7 +10,7 @@ She walked out from behind a set of shelves and he saw that it wasn't a hairpiec
 
 "Welcome to Calidia's General Goods. I'm Calidia. What are you looking for today?" she said.
 
-"Hi, I'm Will. I need a shirt, pants, soap, a cooking pot, salt, pepper, a blanket, and a good kitchen knife."
+"Hi, I'm Will. I need a shirt, pants, soap, a cooking pot, salt, pepper, a blanket, a good kitchen knife and a pack to carry it all."
 
 "And tea," said Calidia. "You forgot the tea."
 
@@ -20,7 +20,7 @@ Calidia turned around and started pulling things off the shelves and stacking th
 
 When she had everything, she pulled a stub of pencil from behind one ear and started scratching figures on a notepad.
 
-"Shirt, pants, soap, pot, salt, pepper, blanket, knife, and tea," she said, then added up the costs. "Looks like it comes to nine silver and eight copper."
+"Shirt, pants, soap, pot, salt, pepper, blanket, knife, pack, and tea," she said, then added up the costs. "Looks like it comes to one gold and six copper."
 
 "That seems high. How much are the pants and shirt?"
 
@@ -106,6 +106,16 @@ Will cast Appraisal on each item.
 >
 > Worth 1 silver, 2 copper.
 
+> Canvas Pack
+>
+> ---
+>
+> Good condition. Waxed canvas, leather straps.
+>
+> Made in Brakenford.
+>
+> Worth 8 copper.
+
 > Black Tea
 >
 > ---
@@ -140,7 +150,7 @@ Ansel came over and looked Will up and down, then sniffed and took a step away f
 
 Calidia looked at Will and said, "Please excuse me."
 
-"Sure," said Will, and started packing up his items, rolling everything up in the new blanket. Item Box could wait until he didn't have an audience.
+"Sure," said Will, and started packing up his items, stuffing everything into the new pack. Item Box could wait until he didn't have an audience.
 
 "That sounds expensive," said Calidia. "Most of my customers just want simple items, nothing fancy."
 
