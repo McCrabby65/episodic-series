@@ -547,7 +547,8 @@ Target about 3,000 words. Lines marked *idea* are placeholders for you to rewrit
 - Days: Ch. 11 is all day 4 (wakes at dawn, teleports to town around 1 p.m., through the gate around 1:45, at the farm by late afternoon). Calidia's request arrives that evening, well within his three days.
 - Mana: roughly 87–89 max. One teleport (15) to town, plus Appraisals in the gate line and at the farm, so he goes to bed at roughly 60–70 if he doesn't drain. In Ch. 12 that's several heals, so his collapse should come from the number of wounded, not from starting empty.
 - Pings: the pendant is cool during the attack, so the guild device isn't involved until someone reports it.
-- Request fees (decided): sending a message to a member's pendant costs 3–6 copper each, and Will promised to cover Calidia's. She sends three: the request in Ch. 11 Scene 4 (that evening, at the farm) and the two follow-ups he reads on waking in Ch. 12, so he owes 9–18 copper, paid at the Guild. Pick the exact price when it first appears on the page.
+
+* Request fees (decided): sending a message to a member's pendant costs 3–6 copper each, and Will promised to cover Calidia's. She sends three: the request in Ch. 11 Scene 4 (that evening, at the farm) and the two follow-ups he reads on waking in Ch. 12, so he owes 9–18 copper, paid at the Guild. Pick the exact price when it first appears on the page.
 
 ### Still open
 
@@ -566,7 +567,7 @@ Target about 3,000 words. Lines marked *idea* are placeholders for you to rewrit
 ### Starting state
 
 - Night of day 4, the Frant farm. Ch. 11 ends with the barking cut off, the goats gone silent, Will jumping from the ladder and running for the barn door.
-- **Mana: 60** when the attack happens (decided). Level 4, Health 150. Healing Lv. 2.
+- **Mana: 6**2 when the attack happens (decided; raised from 60 so the full sequence of casts works). Level 4, Health 150. Healing Lv. 2.
 - Item Box still holds the basketball-sized rocks he collected in Ch. 4, plus his pack, the paper, quill and ink, and Calidia's mug.
 - The Frants are packed to leave at first light. Will told them not to come out if they heard anything.
 - Money about 2g 1s. He owes request fees for Calidia's messages (3–6 copper each).
@@ -574,10 +575,10 @@ Target about 3,000 words. Lines marked *idea* are placeholders for you to rewrit
 ### Scene 1: The yard (\~800)
 
 - Will reaches the barn door. Moonlight, the smashed pen, a shape at the tree line bigger than anything he's seen in Myrrhen: the thing that made the marks. *Idea:* he smells it before he sees it.
-- Appraisal: question marks, like the tracks. What it is stays a mystery until Ch. 14 and 16 (decided): only glimpses in the dark (size, claws, eyes, the sound of it).
+- Appraisal: question marks, like the tracks. What it is stays a mystery to readers until Ch. 14 and 16 (decided): only glimpses in the dark (size, long arms, claws, eyes, the sound of it). Behind the scenes it is a troll (decided; see the bible): it regenerates and is weak to fire, which is why the boulder hurts it without stopping it.
 - The house door bangs open. **Norn runs out with a lantern** to see, and **Merrik runs out after him with a pitchfork** (decided), both against Will's warning.
 - The creature swings at the light. **Merrik jumps in front of Norn** and takes the blow (decided). Norn is knocked down.
-- Will acts: he drops a rock from Item Box onto the creature from as high as he can place it. It doesn't kill it, but it hurts, and the thing breaks away into the trees. The dark hides most of it, but **Norn sees a boulder appear in mid-air** and doesn't know what to make of it (decided).
+- Will acts: he drops a rock from Item Box onto the creature from as high as he can place it. It doesn't kill it, but it hurts, and the thing breaks away into the trees. The dark hides most of it, but **Norn sees a boulder appear in mid-air** and doesn't know what to make of it (decided). How: the blow throws Norn and Merrik into the dark, but Norn lands nearby and, before passing out, sees Will raise his arm and then the boulder appear above the creature (decided). Seeing Will's gesture is what tells Norn the rock came from Will, and it's why he talks only to Will about it in Scene 3.
 - *Idea:* Will remembers Corand's "You're supposed to run away from whatever it is." He ran toward it instead.
 
 ### Scene 2: Healing (\~800)
@@ -589,7 +590,7 @@ Target about 3,000 words. Lines marked *idea* are placeholders for you to rewrit
 
 ### Scene 3: Waking at the Muddy Boot (\~800)
 
-- Will wakes in a bed at **the Muddy Boot** (decided), late morning or afternoon of day 5. The Frants brought him in Merrik's cart at first light, as they were leaving anyway; the guards let them through.
+- The dream (decided): unconscious in the back of Merrik's cart on the road to Brakenford, Will dreams of his last trip with Josh on the Nantahala (Ch. 1). Ideas: the cart's jolting becomes the kayak in a rapid; the cold of the swim at Patton's Run; Josh in the eddy asking quietly, "What do you think you did wrong?" and Will answering "I didn't run"; Josh asking whether he got everyone to the eddy; the parallel between Will shoving Josh clear of the log and Merrik jumping in front of Norn; the postcards he never sent. Keep it short (a few hundred words) and let a real sound or smell (hay, the cart, the town) pull him out of it. Then Will wakes in a bed at **the Muddy Boot** (decided), on day 6 (as drafted: he slept through all of day 5). The Frants brought him in Merrik's cart at first light, as they were leaving anyway; the guards let them through.
 - Who he owes, shown not listed: Marry gave him a room and won't take payment; Tobin carried him upstairs (running gag round three: Will asks how a cook carries a grown man up two flights like a sack of flour, and Tobin dodges); the Frants; the guards who opened the gate.
 - The pendant is warm with waiting messages, and he reads them all: Calidia's "The trader is here. Where are you?" and later "He's leaving at noon." It's past noon. (Request fees: three messages now.)
 - Corand comes to hear the report. Will gives it honestly but leaves out the boulder. Corand: "I told you not to lead it back here." Will: "I didn't. I led a family back here." *Idea:* Corand doesn't ask how a man with no offensive spells drove off something that size, but he notices, on top of the travel time.
@@ -600,19 +601,81 @@ Target about 3,000 words. Lines marked *idea* are placeholders for you to rewrit
 - Calidia arrives, having heard from the gate or Marry. She's angry that he scared her, which is how she shows she was scared. The trader came and went; Will missed it. *Idea:* she sees he has her mug.
 - Plant for Ch. 13: the trader left word that the caravan route is getting dangerous, which threatens her supply line and her shop.
 - **The trust problem (decided):** Will knows he can't keep doing this alone. He needs a Base inside the walls and someone who knows about Teleport and Item Box, but choosing who to trust is hard, and he agonizes over it. It comes down to **Calidia or Corand**: Calidia already knows about Appraisal and keeps his secrets; Corand has already noticed things that don't add up and has the guild's resources. *Idea:* he argues both sides like a code review, pros and cons.
-- **Closing beat:** Will makes the choice at the end of Ch. 12 (decided): Calidia or Corand. Who he picks is still to be decided. *Idea:* the last line looks ahead: the thing is still out there, Norn saw something, and Will can't hide everything much longer.
+- **Closing beat:** Will chooses Calidia (decided, as drafted): Corand is tied to the Guild, Marry and Tobin have their own secrets, and Calidia already keeps the Appraisal secret. She slaps him, hugs him, throws him on the bed and kisses him, then promises secrecy and hears everything: Item Box ("no one has had that skill for centuries"), Healing and Teleport. He sets his new Base in her cellar, teleports her to the Base outside town and back (28 mana per jump), and the chapter ends on her flirting: "I've got more than just hugging on my mind.". *Idea:* the last line looks ahead: the thing is still out there, Norn saw something, and Will can't hide everything much longer.
 
 ### Numbers to track
 
-- Mana: 60 at the attack (decided). Healing cost (decided): by touch, 2 + (tier × 10) at Lv. 2, where Light = 0, Medium = 1, Severe = 2, Critical = 3; at Lv. 3 the multiplier drops to 8. The tally: Merrik's wound is Severe, two casts at 22 = 44 (60 → 16). Norn's ribs are Medium: the first cast costs 12 (16 → 4), and Healing reaches Lv. 3 right after it. The second Medium cast now costs 10, and he has 4, so he runs out before finishing it and collapses with Norn only partly healed.
+- Mana: 62 at the attack (decided). Healing cost (decided): by touch, 2 + (tier × 10) at Lv. 2, where Light = 0, Medium = 1, Severe = 2, Critical = 3; at Lv. 3 the multiplier drops to 8. Item Box and Appraisal cost 1 each. The tally, as drafted: start 62; Item Box drop 61; Appraisal on Norn 60; Appraisal on Merrik 59; Merrik's Severe wound, two casts at 22 (59 → 15); Appraisal on Merrik again 14; Norn's ribs, first Medium cast at 12 (14 → 2), and Healing reaches Lv. 3; Appraisal on Norn ("set but not healed") 1; second Medium cast, now 10: it pulls his last point, does part of the work, and he collapses at 0 ("System crash."). Max mana (decided): 84 going into the attack (he never spent half his pool on the days before it); emptying it gives +2 overnight, so 86 when he wakes on day 6 (sleeping through day 5 adds nothing). After waking: Create Base in Calidia's cellar 5 (86 → 81); jump outside town carrying Calidia 28 (→ 53); jump back 28 (→ 25). As drafted each jump with Calidia costs 28, so Will ends the chapter at 25/86.
 - Possible level-ups: Healing (heavy use) and character level (his first real confrontation since the Thornback). Character level adds +10 Health.
 - Request fees owed: three messages from Calidia, 9–18 copper total.
-- Days: the attack is the night of day 4; he wakes on day 5.
+- Days: the attack is the night of day 4. The Frants bring him in on the morning of day 5, and he wakes on day 6 (as drafted), so Calidia's trader came and went a full day before he wakes.
 
 ### Still open
 
-- **Calidia or Corand, and when.** He chooses at the end of Ch. 12 (decided). Which one is still open. Whoever he picks likely decides the new Base spot (Calidia's back room, or somewhere Corand arranges inside the Guild).
+- **Calidia or Corand, and when.** Resolved: Calidia, with the new Base in her cellar.
 - **What Norn does with what he saw:** decided: he keeps it to himself and asks Will directly (Scene 3). Open: what Will tells him.
 - **Whether anyone dies:** the plan assumes no.
-- **Where the Frants stay in town.**
+- **Where the Frants stay in town: resolved, the Muddy Boot.**
 - **Healing's cost and level are decided (see Numbers to track). Resolved: Severe is organ damage and other life-threatening wounds (a cast or two, like Merrik's); a new Critical tier covers lost limbs and plagues, which take many casts in a row, more than his whole mana pool.**
+
+## Chapter 13 plan
+
+**Working title:** "Dependencies" (idea; Calidia's shop depends on one caravan, and Will is finding out how many people now depend on him). **Job in the book:** the second "Pulled in" chapter. The wave stops being a problem on someone else's farm and becomes a threat to Calidia's shop: Hulda Kettleworth's caravan, carrying the first shipment of pepper and tea, is overdue on a road that monsters are crossing. Will goes after it because it's personal, not because the Guild asked. He meets Hulda, and the chapter ends with the caravan found but not yet safe, which hands Ch. 14 its encounter (where Appraisal shows the monsters are fleeing).
+
+Target about 3,000 words. Lines marked *idea* are placeholders for you to rewrite or drop.
+
+### Starting state
+
+- Morning of day 7, the day after Ch. 12. Will is at the Muddy Boot; the Frants are staying there too (Norn next door, Merrik recovering).
+- Mana: 87 max (86 plus 1 for spending more than half on day 6). Level 4, Health 150. Healing Lv. 3.
+- New Base in Calidia's cellar (Ch. 12). Bases: "home" in the Grimwood, the rapid, the tree outside Brakenford's gate, the cellar.
+- Calidia knows everything and has kissed him. Norn knows Item Box and Healing. Tiria covered for him. Corand knows about Healing and is keeping it quiet.
+- Owes the Guild 9–18 copper in request fees for Calidia's three messages. Still has Calidia's mug.
+- Hulda told Calidia (day 5) she'd be back in about a week with the first shipment, so she's due around day 12.
+
+### Scene 1: Settling up (about 600)
+
+- Day 7. Will pays his request fees at the Guild. *Idea:* Gilda itemizes them like the coin windows in Ch. 7 ("Three requests at four copper..."), and Will finds the one-way pendant even funnier now that it's cost him money.
+- Corand, in passing: a nod and nothing more, which says more than a speech. His report on the farm attack lists "unknown large creature, driven off." *Idea:* Will reads "driven off" and thinks of the boulder.
+- Will returns the mug to Calidia. *Idea:* she makes him keep it ("It's yours now. Tea deal."), which is as close to a commitment as either of them has said out loud. First scene after the kiss: show they're both a little awkward, and she's enjoying his awkwardness more.
+
+### Scene 2: The quiet days, and the plant (about 600)
+
+- A short skip over days 7–11. Will drains his mana each night and does the load testing the bible promised: check mana, teleport holding a rock of known size, check again. He works out the rule for himself (about 1 mana per 10 pounds) and logs it on Corand's paper. *Idea:* the developer framing: "Benchmarks."
+- More of the town filling up: farm families from outside the walls, prices going up, Mortimer Vane's wagons arriving with hired guards. *Idea:* a seed for Ch. 17: Vane's goods get through because he can afford guards; small traders can't.
+- **The plant Ch. 12 didn't place:** travelers in the gate line and at the Muddy Boot talk about monsters crossing the south road, the caravan road Hulda uses. Calidia hears it too.
+
+### Scene 3: Overdue (about 700)
+
+- Day 12, then 13. Hulda doesn't arrive. Tannid comes to Calidia's shop, as formal as ever but clearly worried: the caravan should have reached the waystation two days out, and no word has come back. *Idea:* Tannid hiding his worry behind formality ("Miss Calidia, I have reason to believe Mistress Kettleworth has been delayed").
+- What's at stake: the pepper and tea are Calidia's imports, the only goods Mortimer Vane can squeeze her on (bible). Without them, the shop and the tea deal are in trouble. Hulda is also Tannid's friend of many years.
+- Tannid posts a request at the Guild for someone to ride out to the caravan; no one takes it, because everyone is staying inside the walls. Will's pendant warms with the request, and he reads it, as he reads every one. This is the turn: no one asked Will personally, and he goes anyway.
+- Calidia wants to come; Will says no. *Idea:* she points out that he's the only one who can teleport home if it goes wrong; he points out that she can't. Or she stays because someone has to run the shop. Your call.
+- Tannid insists on coming (see Still open). Will can't teleport somewhere he's never been, so they walk, and he sets a Base along the road every few hours (5 mana each), so he has a way back.
+
+### Scene 4: The south road (about 700)
+
+- The road toward the hills. Signs of monsters crossing: trampled brush on both sides, all the tracks pointing the same way, an abandoned handcart. *Keep the big reveal for Ch. 14:* Will notices everything is moving in one direction but doesn't appraise a monster or connect it yet.
+- Tannid and Will on the road together: Tannid's formality ("William") against Will's jokes. *Idea:* Tannid asks how Will plans to defend a caravan with no weapon, and Will dodges ("I'm very good at throwing rocks").
+- They find the caravan pulled off the road in a defensive circle: a broken axle or a dead ox, the drivers frightened, something having circled the camp at night.
+
+### Scene 5: Hulda (about 500)
+
+- Hulda Kettleworth: just under four and a half feet, very muscular, thick dark hair in several braids, very feminine (bible). She teases Tannid the way Calidia teases Will. *Idea:* "Tannid Ashhand, did you walk all this way because you missed me?" and Tannid turns red behind his beard.
+- She sizes Will up. *Idea:* "So you're the appraiser who sleeps through appointments."
+- The problem: the caravan can't move until the axle is fixed, the goods are too heavy to carry, and it will be dark soon. Will could solve it with Item Box, which would reveal it to two more people (see Still open).
+- **Closing beat:** dusk. The oxen won't settle, the drivers' dogs go quiet, and Will hears branches breaking somewhere beyond the circle of wagons. Leads straight into Ch. 14.
+
+### Numbers to track
+
+- Days: day 7 (fees, mug), days 7–11 (load testing), day 12 (Hulda due), day 13 (Tannid, the request, setting out), day 13 or 14 (finding the caravan).
+- Mana: 87 max on day 7, growing about 1 a night while he drains to at least half for load testing, so about 91–92 by day 13. Each Base along the road costs 5. Teleporting Hulda would be expensive: a muscular dwarf is heavier than she looks.
+- Request fees paid in Scene 1: settle on a number (3–6 copper each) when it first appears on the page.
+
+### Still open
+
+- **Does Tannid come?** Having him along gives Hulda someone to tease and brings the Tannid–Hulda pair together on the page. Going alone is faster and keeps Will's skills safer.
+- **Does Will use Item Box in front of Hulda and Tannid?** Carrying the goods would save the shipment but reveal the skill to a trader and a dwarf who digs into people's backgrounds. Alternatives: fix the axle, drop rocks only in the dark where no one sees, or wait for Ch. 14.
+- **Does Calidia stay or go?**
+- **What the road is called** and how far the waystation is from Brakenford.
+- **Whether the troll is involved here,** or only the fleeing animals and lesser monsters (the troll reveal is saved for Ch. 14 and 16).
