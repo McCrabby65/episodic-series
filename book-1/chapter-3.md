@@ -166,6 +166,10 @@ Will gathered a few of the Bitterroot berries and put them into his Item Box. Wh
 
 Will concentrated on the cut and envisioned it closing up. A green light formed around his hand, and then the cut slowly closed. Warmth spread through his palm like sun on bare skin, followed by a faint itch as the skin knit itself back together. After he was finished, Will felt a little tired, like he'd just climbed a long flight of stairs. He checked his status and saw that his mana was down to 17. *Guess teleport will have to wait for another day.*
 
+<p align="center">
+  <img src="..\images\3-William’s-Magic-Awakens.png" >
+</p>
+
 The light filtering through the trees had turned orange, and the shadows had grown long. The air was cooling, and one by one, the birds were going quiet. Will sat down on a tree root and took stock. "I've got seventeen mana, no shelter, no fire, a dagger and an Item Box with some hallucinogenic mushrooms and a handful of sour berries." *Not the ideal situation.*
 
 Somewhere far off, a wolf howled. A few seconds later, another one answered, much closer. The hair on Will's arms stood up, and the whole forest seemed to hold its breath.

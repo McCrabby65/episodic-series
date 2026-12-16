@@ -27,6 +27,7 @@ Tracks how much of each chapter's final text Paul wrote and how much Claude draf
 | 12 | 3,594 | ~350 | ~3,245 | ~10% | Measured 2026-12-12, chapter complete. The four Appraisal windows and Calidia's two messages (~155), the Josh dream dialogue (~90), Corand's trimmed recap (~75), the troll's reaction and other critique fixes (~20), and the Tobin dodge. See detail below |
 | 13 | 2,620 | ~225 | ~2,395 | ~9% | Measured 2026-12-14, chapter complete (split on 2026-12-13; days 8–11 moved to Ch. 14). The job posting, the Emberbark window, the postcards thought, the critique fixes (opening hook, Paul Bunyan, "half bare," "not far for us," etc.) and the one-trip restructure joins. See detail below |
 | 14 | 2,492 | ~285 | ~2,207 | ~11% | Measured 2026-12-14, chapter complete. The prayer-scene lines, the fund exchange, BENCHMARKS, the closing "Neither of them said Hulda's name," and small critique rewordings. See detail below |
+| 15 | 2,488 | ~175 | ~2,313 | ~7% | Measured 2026-12-16, chapter complete. The opening line and time-skip paragraph, the two Ironheart Oak Appraisal windows, a few short thoughts and Hulda lines, and small rewording cards. See detail below |
 
 ## Chapter 5 detail (Claude-drafted passages kept)
 
@@ -120,5 +121,17 @@ Paul's own lines include the training and skipped breakfast, "It's like collect 
 - Small rewordings from cards: "On the fourth morning," "The priest signed his job slip and handed it back," "Mossa laughed," "said Tobin, leaning out of the kitchen doorway," "go broke," "Tannid, the Frants, and the two of you," "Gilda came back," "Good afternoon," "each with," "to be sure no one was watching," "and the hides are" (~60)
 
 Paul's own lines include the montage, the impulsive kiss and "Because you are wonderful," *I'm way out of my league*, the prayer's "tense family meeting," Kestra's bed joke, Hesk's line, the wolves "talking back," the 2-gold donation, the cookout plan, "my man," "Luck isn't a plan, Will," tracking upwind of the old scent, the two-boar hunt, "Hug time" / "You're such a lech. I like it," "I love what you've done with him" / "Yes, dear," Tobin's "Just finished," "half of Brakenford," the families, "Again, I'm right here" / "Did you say something, Will?" / "Nothing," the south road, "I took him," the tail, and the walk holding hands.
+
+## Chapter 15 detail (Claude-drafted passages kept)
+
+- Opening line: "dusting shelves that were already clean and rearranging goods that didn't need it" (~13)
+- "Or we can walk out to the gate and watch the south road" (~12) and "Staying... Just... stay today" (~4)
+- The time skip: "Time crawled," "Twice. The honey was still honey," "Then they did it all again. The only thing that broke the routine was the bell over the door, and every time it rang, Calidia looked up before the customer was through it" (~41)
+- *So, not delayed. Stopped.* (~4) and *If I tell her, she'll have two people to worry about.* (~10)
+- The two Ironheart Oak Appraisal windows (~53; "Diameter: 9 inches" is Paul's)
+- Hulda: "The one who sleeps through appointments" (~6); "Smart, nice and puts up with you... Uh-huh" and "Will stopped... Hulda had stopped driving" (~12)
+- Small rewordings from cards: "The street was crowded, just like the one," "walked over to it," "I don't know what size you need for the axle," "paced off... and notched the spot," "When they reached the gate," "Calidia walked up and hugged Hulda" (~20)
+
+Paul's own lines include "Is it?," the hug and "that won't help," "And yet, you leave every night," the kiss, "Then I'd have two people to worry about," Norn and Luria and the courting line, *She is so cute when she blushes*, the stressed "supposed," the postponed cookout, the south gate guard and "Don't you want to know which merchant?," Calidia's "never a day," "I'll be back" and the run, the stampede camp, the arrow and "Another step," "Just my natural aversion to sprouting arrows," focused Appraisal's discovery ("I wish I could get Appraisal to search for it" / "Wait... maybe..."), the boot lengths, *This sucks*, Hulda lifting the log and "your pride," *Ouch. But fair*, the drawknife, "Like blood from a stone?," the roar, the letters, forty years and the half-elf lifespan, *I wonder how old this body was*, the skinning joke, the beauty sleep, "I'm not letting you out of my sight," the drag marks and "Very convenient," *This is going to be a long trip*, Will's ramble and the staring oxen, "This ought to be fun," "Crap," the sex advice, the punch and "I deserved that," the tears, and the closing exchange ("Was sex part of your original plan?" / "Too bad. That would have been more fun").
 
 Pure grammar, spelling and punctuation cards are not counted.
