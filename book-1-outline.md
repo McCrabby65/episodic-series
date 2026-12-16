@@ -51,18 +51,20 @@ A 24-chapter draft. Chapter count and order are starting points, not fixed.
 | 10 | Dodges it | Town talk of monster sightings. William decides it isn't his problem; he only came for supplies. He talks to Corand in private about the guild, braced to hide skills he'd rather not have on record. Corand explains that the registration stone reads only character level and mana and checks for criminal titles; it never reads skills. That was Sorriel's smile: Will was worried about nothing. He joins the guild. |
 | 11 | Dodges it | At home he tries to see mana while casting. He reads every guild ping and logs it. After finding claw marks near the wolves' den, he sends the wolves away for their safety and tears down the lean-to. He reports the marks to Corand, refuses a scouting job, then accepts when Corand says he only has to look and run. He spends the night at the Frant farm in the north fields. |
 | 12 | Pulled in | Monsters hit an outlying farm. William heals the wounded until he collapses, and wakes up in town owing people. Calidia's pendant messages are waiting (he missed Tannid's trader), and she visits while he recovers. |
-| 13 | Pulled in | The wave threatens Calidia's supply route and her shop's survival. It becomes personal. Will meets Tannid's trader, whose caravan is the threatened route. |
-| 14 | Pulled in | Appraising the monsters shows they're fleeing, not hunting. He tracks their path back toward the hills. |
-| 15 | Pulled in | Prayer with Mossa: she knows the cause but only hints, in teasing riddles. |
-| 16 | Pulled in | In the hills he finds a newly formed dungeon that has driven monsters out of their territory. |
-| 17 | Stakes rise | Nobody believes him. Mortimer Vane (the merchant Will met at the gate in ch. 7) spreads a rumor that a dragon was sighted, selling overpriced supplies to frightened townsfolk. |
-| 18 | Stakes rise | The wave turns toward the town. William plans a defense using what he has: item box for barricade materials, stored water and a stockpile of rocks from basketball-sized up to as large as his mana allows, bases for evacuating supplies, healing for the defenders. |
-| 19 | Climax | The wave hits. Martial arts, creative spell use and help from the forest animals he healed hold the line; he drops rocks from his item box onto the monsters from above; he has to choose who to heal as his mana runs low. |
-| 20 | Climax | The monsters are turned away from the town: rocks dropped from above slow them, and a wall of stone released from his item box blocks the narrow pass or gully they're funneling through, steering the wave away. William collapses at the end; Calidia and the townsfolk get him to safety. |
-| 21 | Cleanup | Aftermath. Percival Dragonbane, the self-proclaimed B-rank adventurer who hid in the stables during the wave, claims credit for saving the town, and William is happy to let him. Calidia knows the truth. |
-| 22 | Cleanup | Prayer scene. Kestra takes notice of his honest dealing, Sorriel questions a spell trick he improvised, and Aethron is quietly proud. |
-| 23 | Cleanup | Back in the forest. He builds a small shrine so he can pray at home (Sorriel debates whether it counts as a chapel; Aethron is delighted). He sets more bases and settles into a routine of returning to town to restock at Calidia's shop. |
-| 24 | Arc hook | A beast people traveler from Thornwald comes into Calidia's shop, sees William's face, and goes pale, as if seeing a dead man. |
+| 13 | Pulled in | Written (\~2,600 words; split from the original Ch. 13). Day 7: request fees and the raised scouting pay; the chapel's Grimwood job; Calidia keeps the mug and lends him axes; Emberbark and herbs; the delivery ("my men"); dinner at Calidia's, where he cries over Josh in his sleep; forms behind the inn until Tobin says, "Maybe you're asking the wrong question." |
+| 14 | Pulled in | In progress (days 8–12). Load-testing days; the impulsive kiss; a prayer to all five gods (advice about Calidia; Josh and Rachel growing close; the wolves are thriving); a 2-gold donation to the Guild's fund; a welcome cookout planned for Hulda; Will and Calidia hunt two Thornback Boars; Tobin butchers them. Day 12: Hulda doesn't come. |
+| 15 | Pulled in | The wave threatens Calidia's supply route and her shop's survival. It becomes personal. Will meets Tannid's trader, whose caravan is the threatened route. |
+| 16 | Pulled in | Appraising the monsters shows they're fleeing, not hunting. He tracks their path back toward the hills. |
+| 17 | Pulled in | Prayer with Mossa: she knows the cause but only hints, in teasing riddles. |
+| 18 | Pulled in | In the hills he finds a newly formed dungeon that has driven monsters out of their territory. |
+| 19 | Stakes rise | Nobody believes him. Mortimer Vane (the merchant Will met at the gate in ch. 7) spreads a rumor that a dragon was sighted, selling overpriced supplies to frightened townsfolk. |
+| 20 | Stakes rise | The wave turns toward the town. William plans a defense using what he has: item box for barricade materials, stored water and a stockpile of rocks from basketball-sized up to as large as his mana allows, bases for evacuating supplies, healing for the defenders. |
+| 21 | Climax | The wave hits. Martial arts, creative spell use and help from the forest animals he healed hold the line; he drops rocks from his item box onto the monsters from above; he has to choose who to heal as his mana runs low. |
+| 22 | Climax | The monsters are turned away from the town: rocks dropped from above slow them, and a wall of stone released from his item box blocks the narrow pass or gully they're funneling through, steering the wave away. William collapses at the end; Calidia and the townsfolk get him to safety. |
+| 23 | Cleanup | Aftermath. Percival Dragonbane, the self-proclaimed B-rank adventurer who hid in the stables during the wave, claims credit for saving the town, and William is happy to let him. Calidia knows the truth. |
+| 24 | Cleanup | Prayer scene. Kestra takes notice of his honest dealing, Sorriel questions a spell trick he improvised, and Aethron is quietly proud. |
+| 25 | Cleanup | Back in the forest. He builds a small shrine so he can pray at home (Sorriel debates whether it counts as a chapel; Aethron is delighted). He sets more bases and settles into a routine of returning to town to restock at Calidia's shop. |
+| 26 | Arc hook | A beast people traveler from Thornwald comes into Calidia's shop, sees William's face, and goes pale, as if seeing a dead man. |
 
 ## Seeds for the series
 
@@ -620,62 +622,56 @@ Target about 3,000 words. Lines marked *idea* are placeholders for you to rewrit
 
 ## Chapter 13 plan
 
-**Working title:** "Dependencies" (idea; Calidia's shop depends on one caravan, and Will is finding out how many people now depend on him). **Job in the book:** the second "Pulled in" chapter. The wave stops being a problem on someone else's farm and becomes a threat to Calidia's shop: Hulda Kettleworth's caravan, carrying the first shipment of pepper and tea, is overdue on a road that monsters are crossing. Will goes after it because it's personal, not because the Guild asked. He meets Hulda, and the chapter ends with the caravan found but not yet safe, which hands Ch. 14 its encounter (where Appraisal shows the monsters are fleeing).
+**Status:** written, about 2,600 words (split from the original Ch. 13 on 2026-12-13; everything after Tobin's line moved to Ch. 14). **Working title:** "Dependencies" (idea). **Job in the book:** a quiet "Pulled in" chapter. Will finds his footing in a crowded town, takes on work that helps people, and lets Calidia closer; his grief catches up with him. It ends on a question he can't answer yet.
 
-Target about 3,000 words. Lines marked *idea* are placeholders for you to rewrite or drop.
+### As written (all day 7)
 
-### Starting state
+- **Opening:** "For the first time since the farm, Will woke up without the smell of that thing in his nose." Training in the courtyard; he skips Marry's breakfast to go to the Guild.
+- **The Guild:** pays the request fees (3 at 4 copper = 1s 2c; *It's like collect calls*). Gilda: Corand wrote the scouting report from Merrik's account and raised the pay from 5s to 1g 5s after Will saved the Frants. Will wants to pay for the Frants' rooms; Gilda says Marry won't let him and offers to ask Corand about a fund. The chapel's Grimwood posting (firewood 2c the bundle; brightwort, sleepwort and feverfoil paid by weight at the chapel; "Do not go alone"); Gilda stamps it anyway. (A suggestion card moves the posting to this first visit so there's only one trip to Calidia's.)
+- **Calidia's shop:** she makes him keep the mug ("part of the deal"); shelves low, Hulda due in five days. Will asks her to help cover where his supplies come from; "you'll owe me." "What am I going to do for a boy-toy?" / "The interview process would be murder." She lends him two Durnhold axes from Tannid's stock.
+- **The Grimwood:** the home Base is empty of wolves. Emberbark (Appraisal window); felling by trial and error ("whee," *Paul Bunyan can sleep easy*); heals his blisters into calluses; four trees; herbs downstream (feverfoil is also called feverfern).
+- **The chapel:** crowded with the sick; priests casting Healing. "My men" unload the wood (*I should ask Aethron if it's a sin to lie to priests*). He'll collect the pay after they weigh the herbs.
+- **Calidia's house:** she cooks him dinner; he falls asleep, calls Josh's name and apologizes in his sleep (*Rachel. Danny. Mom and Dad. I never even sent the postcards.*); she holds him while he cries: "We both have painful things in our past." "I don't need to know, but I'll be here."
+- **Behind the inn:** Marry: Tobin does his best thinking when he's moving. Forms until exhausted (*I gave up on love... Do I love her? How can I... keep my past secret?*). **Closing line:** Tobin: "Hmm. Then maybe you're asking the wrong question."
 
-- Morning of day 7, the day after Ch. 12. Will is at the Muddy Boot; the Frants are staying there too (Norn next door, Merrik recovering).
-- Mana: 87 max (86 plus 1 for spending more than half on day 6). Level 4, Health 150. Healing Lv. 3.
-- New Base in Calidia's cellar (Ch. 12). Bases: "home" in the Grimwood, the rapid, the tree outside Brakenford's gate, the cellar.
-- Calidia knows everything and has kissed him. Norn knows Item Box and Healing. Tiria covered for him. Corand knows about Healing and is keeping it quiet.
-- Owes the Guild 9–18 copper in request fees for Calidia's three messages. Still has Calidia's mug.
-- Hulda told Calidia (day 5) she'd be back in about a week with the first shipment, so she's due around day 12.
+### Numbers
 
-### Scene 1: Settling up (about 600)
+- Money at end of day 7: about 3g 4s 8c (2g 1s + 1g 5s − 1s 2c). Chapel pay still owed.
+- Mana: 87 max on day 7; teleport out and back, Appraisals, Healing; drains the rest at night (+2 → 89 on day 8).
 
-- Day 7. Will pays his request fees at the Guild. *Idea:* Gilda itemizes them like the coin windows in Ch. 7 ("Three requests at four copper..."), and Will finds the one-way pendant even funnier now that it's cost him money.
-- Corand, in passing: a nod and nothing more, which says more than a speech. His report on the farm attack lists "unknown large creature, driven off." *Idea:* Will reads "driven off" and thinks of the boulder.
-- Will returns the mug to Calidia. *Idea:* she makes him keep it ("It's yours now. Tea deal."), which is as close to a commitment as either of them has said out loud. First scene after the kiss: show they're both a little awkward, and she's enjoying his awkwardness more.
+### Open from this chapter
 
-### Scene 2: The quiet days, and the plant (about 600)
+- Calidia's "you'll owe me" for covering for him: not yet paid off.
+- The plan's donations through Corand ("my supplier" story) and the water and shelter materials outside the chapel did not happen in Ch. 13. Use them later or drop them.
+- The wave and the troll are barely mentioned; Ch. 14 should keep the threat visible.
 
-- A short skip over days 7–11. Will drains his mana each night and does the load testing the bible promised: check mana, teleport holding a rock of known size, check again. He works out the rule for himself (about 1 mana per 10 pounds) and logs it on Corand's paper. *Idea:* the developer framing: "Benchmarks."
-- More of the town filling up: farm families from outside the walls, prices going up, Mortimer Vane's wagons arriving with hired guards. *Idea:* a seed for Ch. 17: Vane's goods get through because he can afford guards; small traders can't.
-- **The plant Ch. 12 didn't place:** travelers in the gate line and at the Muddy Boot talk about monsters crossing the south road, the caravan road Hulda uses. Calidia hears it too.
+## Chapter 14 plan
 
-### Scene 3: Overdue (about 700)
+**Status:** written, about 2,600 words (days 8–11; ends on the afternoon of day 11, so day 12 and Hulda's absence move to Ch. 15). **Job in the book:** answer Tobin's "wrong question," then pull Will back toward the wave. The prayer gives him permission to stay and love Calidia; the cookout he plans for Hulda's arrival becomes the hook when she doesn't come.
 
-- Day 12, then 13. Hulda doesn't arrive. Tannid comes to Calidia's shop, as formal as ever but clearly worried: the caravan should have reached the waystation two days out, and no word has come back. *Idea:* Tannid hiding his worry behind formality ("Miss Calidia, I have reason to believe Mistress Kettleworth has been delayed").
-- What's at stake: the pepper and tea are Calidia's imports, the only goods Mortimer Vane can squeeze her on (bible). Without them, the shop and the tea deal are in trouble. Hulda is also Tannid's friend of many years.
-- Tannid posts a request at the Guild for someone to ride out to the caravan; no one takes it, because everyone is staying inside the walls. Will's pendant warms with the request, and he reads it, as he reads every one. This is the turn: no one asked Will personally, and he goes anyway.
-- Calidia wants to come; Will says no. *Idea:* she points out that he's the only one who can teleport home if it goes wrong; he points out that she can't. Or she stays because someone has to run the shop. Your call.
-- Tannid insists on coming (see Still open). Will can't teleport somewhere he's never been, so they walk, and he sets a Base along the road every few hours (5 mana each), so he has a way back.
+### As written so far
 
-### Scene 4: The south road (about 700)
+- **Days 8–10:** a montage of load testing in the Grimwood, dinner with Calidia each night, mana drained at the Muddy Boot.
+- **Day 11 morning:** Calidia asks about the chapel money; Will forgot. The impulsive kiss ("Because you are wonderful"; "Maybe every day, or every few hours"; *I'm way out of my league*).
+- **Chapel:** collects a medium-sized pouch (amount open, about 3–6 silver). Prays: a "tense family meeting." Mossa: "It's not up to you to decide if you deserve her"; Kestra: "When she threw you on that bed"; Sorriel: "Waiting is not betrayal"; Mossa: "It's the same root, little brother"; Hesk: "These questions speak of what you are afraid of"; Kestra: "Ask what she wants instead. Then listen"; Mossa: stop blushing. Aethron: his parents and Daniel are working through their grief; Josh has helped them; Rachel meets Josh weekly, "Lately, I think, not only about you." The wolves are thriving, and they're "talking back."
+- **Guild:** Corand set up a fund for the Frants' stay; Will donates 2 gold.
+- **The cookout plan:** a welcome cookout for Hulda, Tannid, the Frants, Marry and Tobin. Calidia insists on coming to hunt ("my man"; "Luck isn't a plan, Will"). They teleport to the Base nearest the old Thornback fight; Calidia tracks upwind of the old scent; Will kills two Thornback Boars with the boulder (out in front of the charge, then dropped from above). Back in the cellar around noon.
+- **Lunch at the Muddy Boot:** Marry: "Calidia, I love what you've done with him." / "He's still a work in progress." / "I'm right here." / "Yes, dear."
 
-- The road toward the hills. Signs of monsters crossing: trampled brush on both sides, all the tracks pointing the same way, an abandoned handcart. *Keep the big reveal for Ch. 14:* Will notices everything is moving in one direction but doesn't appraise a monster or connect it yet.
-- Tannid and Will on the road together: Tannid's formality ("William") against Will's jokes. *Idea:* Tannid asks how Will plans to defend a caravan with no weapon, and Will dodges ("I'm very good at throwing rocks").
-- They find the caravan pulled off the road in a defensive circle: a broken axle or a dead ox, the drivers frightened, something having circled the camp at night.
+### Written after the hunt (day 11 afternoon)
 
-### Scene 5: Hulda (about 500)
+- The montage now includes the load-test result: about 1 mana for every 10 pounds, written on Corand's paper under BENCHMARKS. The chapter opens on "The next few days seemed to blend together."
+- **Lunch and Tobin:** grilled fish with a halved bitterroot berry. Tobin has both boars dressed in minutes ("Just finished"): meat in the Muddy Boot's cold cellar, tusks and spines wrapped, hides over the fence. Will: "But... when..." Tobin shrugs.
+- **The cookout:** Calidia and Will ask Marry and Tobin to host a welcome cookout for Hulda, Tannid and the Frants; Marry: "that's enough meat to feed half of Brakenford"; they invite all the families sheltering in town. Marry and Calidia will spread the word. "He's making progress" / "he's worth the effort" / "Again, I'm right here" / Tobin: "Did you say something, Will?" / "Nothing."
+- **The Guild:** a borrowed cart; Gilda and Corand price the parts at 10g 5s; Will gives 2g more to the Frant fund. Gilda: "Did you run into these on the south road?" Calidia tracked them ("He didn't take me. I took him."). More monster sightings on the south road; Calidia's tail twitches. "Two more gold for the Frants?" / "Marry won't take my money... But she'll take the Guild's." / "I try."
+- **Closing:** "On the walk back to Calidia's store, Will held her hand. Neither of them said Hulda's name."
 
-- Hulda Kettleworth: just under four and a half feet, very muscular, thick dark hair in several braids, very feminine (bible). She teases Tannid the way Calidia teases Will. *Idea:* "Tannid Ashhand, did you walk all this way because you missed me?" and Tannid turns red behind his beard.
-- She sizes Will up. *Idea:* "So you're the appraiser who sleeps through appointments."
-- The problem: the caravan can't move until the axle is fixed, the goods are too heavy to carry, and it will be dark soon. Will could solve it with Item Box, which would reveal it to two more people (see Still open).
-- **Closing beat:** dusk. The oxen won't settle, the drivers' dogs go quiet, and Will hears branches breaking somewhere beyond the circle of wagons. Leads straight into Ch. 14.
+### Numbers
 
-### Numbers to track
+- Mana: 95 max on day 11; about 28 left after the jump home, drained at night (+2 → 97 on day 12).
+- Money: about 10g 4s at the end of day 11 (the chapel pouch counted at about 4s; 4g given to the Frant fund today).
+- Days: Hulda is due day 12.
 
-- Days: day 7 (fees, mug), days 7–11 (load testing), day 12 (Hulda due), day 13 (Tannid, the request, setting out), day 13 or 14 (finding the caravan).
-- Mana: 87 max on day 7, growing about 1 a night while he drains to at least half for load testing, so about 91–92 by day 13. Each Base along the road costs 5. Teleporting Hulda would be expensive: a muscular dwarf is heavier than she looks.
-- Request fees paid in Scene 1: settle on a number (3–6 copper each) when it first appears on the page.
+## Chapter 15 plan (outline only, carried over from the old Ch. 13)
 
-### Still open
-
-- **Does Tannid come?** Having him along gives Hulda someone to tease and brings the Tannid–Hulda pair together on the page. Going alone is faster and keeps Will's skills safer.
-- **Does Will use Item Box in front of Hulda and Tannid?** Carrying the goods would save the shipment but reveal the skill to a trader and a dwarf who digs into people's backgrounds. Alternatives: fix the axle, drop rocks only in the dark where no one sees, or wait for Ch. 14.
-- **Does Calidia stay or go?**
-- **What the road is called** and how far the waystation is from Brakenford.
-- **Whether the troll is involved here,** or only the fleeing animals and lesser monsters (the troll reveal is saved for Ch. 14 and 16).
+Opens on day 12: the cookout is ready (meat in the Muddy Boot's cold cellar, the families invited), and Hulda doesn't come; Calidia tries not to show she's worried, remembering Gilda's south-road sightings. Hulda is still overdue on day 13. Tannid comes to Calidia's, formal and worried; his Guild request goes unanswered, and Will takes it. They walk the south road (Will sets a Base every few hours, 5 mana each); tracks all heading one way; the caravan circled up with a broken axle; Hulda ("Tannid Ashhand, did you walk all this way because you missed me?"; "So you're the appraiser who sleeps through appointments"). Ends at dusk with branches breaking beyond the wagons. Still open: whether Tannid comes, whether Will uses Item Box in front of them, whether Calidia stays, the road's name and the waystation distance, and whether the troll is involved.

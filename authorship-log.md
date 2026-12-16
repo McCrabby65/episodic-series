@@ -25,6 +25,8 @@ Tracks how much of each chapter's final text Paul wrote and how much Claude draf
 | 10 | 2,963 | ~700 | ~2,260 | ~24% | Measured 2026-12-11, chapter complete. Mostly sensory cards (both passes), Vella's and the pendant's Appraisal windows, the ending (~75 words), and many short thought lines and dialogue fixes. See detail below |
 | 11 | 3,476 | ~280 | ~3,195 | ~8% | Measured 2026-12-12, chapter complete; re-measured the same day after the critique cards (~50 Claude words). Mostly the sensory pass, a few clarity and continuity rewrites, the claw-mark measurement lines and the critique fixes. See detail below |
 | 12 | 3,594 | ~350 | ~3,245 | ~10% | Measured 2026-12-12, chapter complete. The four Appraisal windows and Calidia's two messages (~155), the Josh dream dialogue (~90), Corand's trimmed recap (~75), the troll's reaction and other critique fixes (~20), and the Tobin dodge. See detail below |
+| 13 | 2,620 | ~225 | ~2,395 | ~9% | Measured 2026-12-14, chapter complete (split on 2026-12-13; days 8–11 moved to Ch. 14). The job posting, the Emberbark window, the postcards thought, the critique fixes (opening hook, Paul Bunyan, "half bare," "not far for us," etc.) and the one-trip restructure joins. See detail below |
+| 14 | 2,492 | ~285 | ~2,207 | ~11% | Measured 2026-12-14, chapter complete. The prayer-scene lines, the fund exchange, BENCHMARKS, the closing "Neither of them said Hulda's name," and small critique rewordings. See detail below |
 
 ## Chapter 5 detail (Claude-drafted passages kept)
 
@@ -100,5 +102,23 @@ Paul's own lines include the mana drain by failure, "Pick up some milk while you
 - Critique fixes: the boulder hitting "square on the nose" and the troll grunting, shaking its head "like a wet dog" and crashing back into the trees; "Norn hesitated."; "The door flew open, and Calidia stormed in."
 
 Paul's own lines include the stench and the troll glimpse, "Then Merrik and Norn were not there," the healing by picturing the repair, "System crash.," the Patton's Run swim, waking at the Muddy Boot and "Did I die again?," Marry's "Friends always help friends" and her romance misread, Norn's private visit and Will's reasons for hiding his skills, Corand's "Except." and the shirt, "I just want to live a simple life," Will's trust reasoning, the slap and hug, "She's just worried that our deal would be impacted," the bed, the kiss and "You look like a fish," the bedroom-skills banter, "No one has had that skill for centuries," the licking, the Teleport and Base explanation, the cellar, "Please, Mister Will, put your Base in my cellar," the naked-teleport worry and the clothes, the round trip and its cost, "I'm just not used to a beautiful woman hugging me," and Calidia's last line.
+
+## Chapter 13 detail (Claude-drafted passages kept)
+
+- The Guild posting (~35) and the Emberbark Appraisal window (~30)
+- "Rachel. Danny. Mom and Dad. I never even sent the postcards." (~11)
+- Critique and review fixes: the opening hook ("For the first time since the farm, Will woke up without the smell of that thing in his nose."), "for his own sake and for the people who'd stuck their necks out for him," *Paul Bunyan can sleep easy*, "The shelves were still half bare," "The Grimwood's not far for us, so it didn't take long," "but after you saved the Frant family, Corand raised it to," "go broke being generous," "She must have heard the pain in his voice, because," and the one-trip joins ("I already took one, for the chapel," "Will's ears flamed up again.") (~110)
+
+Paul's own lines include the training and skipped breakfast, "It's like collect calls," the scouting pay and the fund, "Did you read this?," the mug, the boy-toy and "interview process" exchange, the woodcutting and "Lather. Rinse. Repeat.," the calluses, "my men" and *I should ask Aethron if it's a sin to lie to priests*, Calidia's house and the curry, the Josh nightmare, "We both have painful things in our past," the forms and the love questions, and Tobin's "Maybe you're asking the wrong question."
+
+## Chapter 14 detail (Claude-drafted passages kept)
+
+- Prayer-scene lines from Claude's suggestions: "It's not up to you to decide if you deserve her. She's made her decision," "Waiting is not betrayal," "It's the same root, little brother," "Ask what she wants instead. Then listen," "And for the love of all growing things, stop blushing every time she touches you. It's adorable, but she'll eat you alive," Aethron's "Lately, I think, not only about you" (~75)
+- BENCHMARKS ("By the third day he had it: about one mana for every ten pounds…") (~25)
+- The fund exchange ("Two more gold for the Frants?… Gilda said you gave two this morning, too." / "Marry won't take my money for their rooms… But she'll take the Guild's." / "So you're paying Marry through Corand") (~35)
+- "Neither of them said Hulda's name." (~6)
+- Small rewordings from cards: "On the fourth morning," "The priest signed his job slip and handed it back," "Mossa laughed," "said Tobin, leaning out of the kitchen doorway," "go broke," "Tannid, the Frants, and the two of you," "Gilda came back," "Good afternoon," "each with," "to be sure no one was watching," "and the hides are" (~60)
+
+Paul's own lines include the montage, the impulsive kiss and "Because you are wonderful," *I'm way out of my league*, the prayer's "tense family meeting," Kestra's bed joke, Hesk's line, the wolves "talking back," the 2-gold donation, the cookout plan, "my man," "Luck isn't a plan, Will," tracking upwind of the old scent, the two-boar hunt, "Hug time" / "You're such a lech. I like it," "I love what you've done with him" / "Yes, dear," Tobin's "Just finished," "half of Brakenford," the families, "Again, I'm right here" / "Did you say something, Will?" / "Nothing," the south road, "I took him," the tail, and the walk holding hands.
 
 Pure grammar, spelling and punctuation cards are not counted.
