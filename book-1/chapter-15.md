@@ -6,13 +6,13 @@ The next day, when Will arrived at Calidia's store, she was dusting shelves that
 
 "Is it?" asked Will. "I know you're worried about Hulda. If you want, we can go talk to Tannid. Or we can walk out to the gate and watch the south road."
 
-Calidia walked over and hugged Will. "Thank you. But that won't help."
+Calidia walked over and hugged Will. “Thank you. But that won’t help.”
 
-"What will help?" asked Will.
+“What will help?” asked Will.
 
-"Staying," she said. "Just... stay today."
+“Staying,” she said. “Just... stay today.”
 
-"I'll stay as long as you want," he said.
+“I’ll stay as long as you want,” he said.
 
 “And yet, you leave every night,” she said.
 
@@ -20,7 +20,7 @@ He felt his ears burning. “Well, uh...”
 
 Then she kissed him.
 
-“I can ask the Guild if there have been any jobs along the south road. I can always take a gathering job out there,” he said.
+When he could think again, he cleared his throat. “I can ask the Guild if there have been any jobs along the south road. I can always take a gathering job out there,” he said.
 
 “Then I’d have two people to worry about,” she said.
 
@@ -74,13 +74,13 @@ When he got to the south gate, he didn’t recognize any of the guards, so he wa
 
 “There’s been no merchants in through the south gate all day,” he said. “It’s probably just a slow day.”
 
-“Will, I’ve lived here for years, and there has never been a day when there were no merchants coming into the town via the south gate,” said Calidia.
+“Will, I’ve lived here for years, and there has never been a day when there were no merchants coming through the south gate,” said Calidia.
 
 Will walked over and hugged her. “I’ll be back.”
 
 *If I tell her, she’ll have two people to worry about.*
 
-Then he left the store, walking back through the town toward the south gate. When he passed through the gate, he started running. He hadn’t had to run much since he got to this world, but he had done a lot of walking and other strenuous things, and with Item Box, he didn’t need to carry anything.
+Then he left the store, walking back through the town toward the south gate. When he passed through the gate, he started running. He hadn’t had to run much since he got to this world, but weeks of hauling rocks and chopping wood had to count for something, and with Item Box, he didn’t need to carry anything.
 
 *I should be able to make good time, but it’ll be tight. Night is only a few hours away.*
 
@@ -98,7 +98,7 @@ He stopped and raised his hands to show they were empty. “I can do that. I cam
 
 “The shipment is important to someone I care about,” he said.
 
-“Dravin, are you daft? We need all the help we can get,” came a different voice from the wagons. Then a very muscular woman jumped up onto one of the wagons’ seats. “Come closer. Slowly.”
+“Dravin, are you daft? We need all the help we can get,” came a different voice from the wagons. Then a very muscular woman jumped up onto a wagon seat. “Come closer. Slowly.”
 
 Will slowly walked forward, arms raised.
 
@@ -122,7 +122,7 @@ Will walked over to the wagons.
 
 “Does that mean you’re Hulda?” he asked.
 
-“That I be. Why’re you out here?” asked Hulda.
+“That I am. Why’re you out here?” asked Hulda.
 
 “As I said, Calidia is important to me. She’s worried about your caravan. So I came to see if you needed any help.”
 
@@ -156,6 +156,8 @@ When Will got to the trees, he cast Appraisal on them.
 
 Will looked for a smaller tree, something only nine or ten inches in diameter. *I wish I could get Appraisal to search for it.*
 
+*I’ve been running SELECT star on the whole forest. What I need is a WHERE clause.*
+
 “Wait... maybe...” he said.
 
 He cast Appraisal again, but this time thinking “tree nine or ten inch diameter.”
@@ -168,13 +170,13 @@ He looked around and saw a window pop up about fifteen feet away. He walked over
 >
 > **Diameter:** 9 inches.
 
-Will took the axe out of his Item Box, then started cutting. It took longer than when he was cutting the trees in the Grimwood. *This must be a harder wood than those.*
+Will took the axe out of his Item Box, then started cutting.
 
-It took him just over an hour to cut the tree down and cut the branches off of it. He walked back to the wagons. “Hey, Hulda,” he called. “I found an Ironheart Oak tree that’s got a nine-inch diameter base. I cut it down, but I don’t know what size you need for the axle.”
+It took him just over an hour to cut the tree down and cut the branches off of it. He walked back to the wagons. “Hey, Hulda,” he called. “I found an Ironheart Oak that’s got a nine-inch diameter base. I cut it down, but I don’t know what size you need for the axle.”
 
 “We need something about six and a half feet long, with a minimum diameter of around seven inches,” she yelled over.
 
-“Ok. Give me a few minutes,” said Will. He returned to the tree he had cut down, paced off seven boot lengths along the trunk and notched the spot with his axe, then started cutting three or four inches past the notch. After several minutes, he had the section of tree ready. He tried to lift it. It was very heavy. *There’s no way I can carry that all the way back to the wagons.* He put the section into Item Box. *But as long as they can’t see me, I can get it a lot closer, then just drag it.*
+“Ok. Give me a few minutes,” said Will. He returned to the tree he had cut down, paced off seven boot lengths along the trunk and notched the spot with his axe, then started cutting three or four inches past the notch. After several minutes, he had the section of tree ready. He tried to lift it and nearly gave himself a hernia. *There’s no way I can carry that all the way back to the wagons.* He put the section into Item Box. *But as long as they can’t see me, I can get it a lot closer, then just drag it.*
 
 He walked back to within sixty feet of the wagons and took the section out of Item Box. Will lifted one end and started dragging. *This sucks.*
 
@@ -206,6 +208,12 @@ Hulda took out a strange-looking piece of metal. It had a sharp-looking blade th
 
 “There was a loud roar, then the monsters poured out of the woods,” she said.
 
+*Another roar. Like the one in the Grimwood?*
+
+“What kind of roar?” he asked.
+
+“Not one I’ve ever heard. And I’ve heard a few,” she said.
+
 She had all the bark off and started taking the softer outer wood off.
 
 “Were there other merchants coming?”
@@ -236,7 +244,7 @@ She had all the bark off and started taking the softer outer wood off.
 
 “You should have thought about that before you left.”
 
-They kept talking through the night. Will didn’t realize he had fallen asleep until Hulda kicked his foot.
+They kept talking through the night, the drawknife scraping in the firelight while Hulda told stories about Tannid that Will promised never to repeat. Will didn’t realize he had fallen asleep until Hulda kicked his foot.
 
 “Axle is fixed,” she said. “We can get going when you’re done with your beauty sleep.”
 
@@ -266,7 +274,7 @@ Will climbed onto the bench beside Hulda. She guided the oxen forward, and the o
 
 “She’s smart, nice, and puts up with me,” he said. “...when she gets worried, her tail twitches in a really cute way. She hums as she counts inventory. She’s really cute when she blushes.”
 
-Will stopped. He realized that Hulda had stopped driving the wagon. She and the oxen were all looking at him.
+Will stopped. He realized that Hulda had stopped the wagon. She and the oxen were all looking at him.
 
 “Smart, nice and puts up with you,” she said. “Uh-huh.”
 
@@ -278,7 +286,7 @@ Will didn’t understand what she meant until he spotted Calidia in the crowd wa
 
 “Ha! I hope you thought of something to take her mind off being mad at you,” she said. “I’d go with sex, but that might get a bit awkward with everyone standing around.”
 
-Will felt his ears and face flaming.
+Will found something fascinating about the oxen.
 
 When they reached the gate, the guards started inspecting the wagons. Will and Hulda got down from the wagon.
 
