@@ -408,6 +408,6 @@ Will looked at the boulders that had been pushed away from the den and saw that 
 
 Will was still looking around the den when he heard another roar. This time it was much closer and louder. *That’s my cue.*
 
-Will cast Teleport to the closest Base to Brakenford on the south road. It was still a half hour’s walk from town, but it was better than trying to explain how he had gotten past the guards.
+Will cast Create Base, then cast Teleport to the closest Base to Brakenford on the south road. It was still a half hour’s walk from town, but it was better than trying to explain how he had gotten past the guards.
 
 Will had a question, and he knew which goddess knew the answer.

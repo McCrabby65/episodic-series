@@ -89,6 +89,9 @@ These are draft choices or gaps in this outline.
 - [x] How exactly William turns the wave away in the climax (decided: dropping rocks to slow them and blocking a pass with stone to steer the wave away)
 - [x] Whether the fox or wolf appears in Book 1: yes, through his healing practice (decided)
 - [ ] Book 1 title
+- [ ] Will and Calidia's first night together: closed door, alluded to but never shown, in Ch. 23 (decided). Open: whether Will tells her where he's from and about the gods first; how to allude to it (a scene cut, the morning after, a callback to "more testing later")
+- [x] Calidia's beast-person senses (decided): scent tells her emotions (worry, fear); heartbeat and breathing give away lies. She can tell Will believes what he says, not whether it's true. Open: whether all beast people can do this; whether Will learns she can.
+- [x] Ch. 18 (2026-12-19): the cause is a new dungeon high on Old Knuckle's eastern face, above the troll's old den, solidly inside Marant; its roars are the dungeon growing; each roar drives out the weaker monsters on its top level. Calidia's brother Garrett Stone (real surname Fennick) arrives a day or two later, in Ch. 19. Details in the series bible and the Ch. 18 outline.
 
 ## Chapter 1 plan
 

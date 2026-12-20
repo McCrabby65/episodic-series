@@ -10,9 +10,10 @@ Target about 3,000 words. Lines marked *idea* are placeholders for you to rewrit
 
 - **Day 15, early afternoon.** Will has just teleported from the troll’s old den at the foot of the Knuckles to the trail Base on the south road nearest Brakenford, a half hour’s walk from the south gate (end of Ch. 16).
 - **What he carries in Item Box:** scraps of the troll’s long hair (Appraisal: only ?????????), the splintered yellow-grey fingernail with something stuck to it, and his log on Corand’s paper.
+- **Bases added in Ch. 16:** a Base at the troll’s old den, set just before he teleported out (5 mana).
 - **What he saw:** the stampede in the forest at the foot of the Knuckles (named the Tanglewood by Calidia in Scene 2); Appraisal on the fleeing animals (“Panicked. Fleeing.”); roars; trees bigger than his shelter tree pushed over; his tree Base buried under a fallen trunk (Teleport threw him clear); a swath of downed trees leading to the troll’s den; the den abandoned long enough for seeds to sprout on the boulders; a closer roar while he was at the den.
 - **His conclusion so far:** “The troll didn’t just wander up to the Frants’ farm. Something drove it out of here a long time ago. And whatever that was, it’s still here.”
-- **Mana:** about 99 to 101 max, roughly half left on arrival. Healing the lip costs 2.
+- **Mana:** 101 max on day 15. He didn't drain it on the night of day 14 in the Knuckles (decided 2026-12-19: he never drains on a scouting trip, so he can always jump out), and day 14's spending was under half, so no gain that night. Day 15 cost about 80 (four jumps, the Tanglewood and den Bases, about ten Appraisals), so he arrives in town with about 20. Healing the lip costs 2.
 - **The split lip** from Calidia’s punch is still unhealed.
 - **Money:** about 10g 4s, with the scouting pay owed by Corand.
 
@@ -98,7 +99,7 @@ Target about 3,000 words. Lines marked *idea* are placeholders for you to rewrit
 ## Numbers to track
 
 - **Days:** day 15 afternoon and evening; Scene 6 runs from the small hours of day 16 to first light. Chapter 18 starts at dawn on day 16, with Will short on sleep.
-- **Mana:** roughly half on arrival; Healing on the lip (2); Appraisals (including the pendant). No nightly drain is shown in the draft, so the +2 max gain is uncertain; about 99 to 103 max on day 16.
+- **Mana:** about 20 on arrival; Healing on the lip (2); Appraisals (including the pendant). Back in town, he drains the rest at the Muddy Boot as usual (+2), so **103 max on day 16**.
 - **Money:** about 10g 4s + scouting pay (1g 5s planned; not stated in the draft) − 3s 5c for the pendant = about 11g 5s 5c.
 - **Items:** the hair and fingernail are with Corand, going to Vella. Calidia now wears the carnelian pendant (separate from Will’s guild pendant).
 
@@ -118,7 +119,6 @@ Target about 3,000 words. Lines marked *idea* are placeholders for you to rewrit
 - **How does Calidia come to believe him?** Options discussed: her senses tell her he isn’t lying; the gods confirm it; “You can’t haggle and you can’t lie. I believe you.”
 - **Do all beast people have Calidia’s senses?** Does Will ever learn she can read him?
 - **Do people in Myrrhen know what a dungeon is?** Now decides how Will names it when he finds it in Ch. 18, and how hard Ch. 19’s disbelief is.
-- **Did Will drain his mana on the night of day 15?** Decide for the Ch. 18 mana numbers.
 - **How old is the dungeon?** The den was abandoned long ago, while the chapter table calls the dungeon “newly formed.” Worth fixing a rough age.
 - **What roars?** A creature the dungeon made, something at its entrance, or something Will meets in Ch. 18? Appraisal shows only ??? either way.
 - **Does Calidia go with him to the Knuckles in Ch. 18?**
