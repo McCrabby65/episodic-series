@@ -286,7 +286,7 @@ Garrett looked at Will, then sarcastically said, “Yeah, you just run up and hi
 
 Will looked at him flatly, then opened Item Box over the ogre and dropped the boulder on its head. The boulder didn’t kill the ogre, but it did knock it to the ground and leave it stunned.
 
-“Item Box, remember,” said Will.
+“Item Box, remember,” said Will. He put the boulder back in Item Box. *Speak softly and carry a big rock, or something like that.*
 
 “Yeah, but you never said you had a rock that big in it,” said Garrett.
 
